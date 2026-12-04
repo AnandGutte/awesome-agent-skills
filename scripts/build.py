@@ -273,6 +273,8 @@ def build(config, skills, metrics, destination):
     write(destination / 'robots.txt', f'User-agent: *\nAllow: /\nSitemap: {config["website"]}sitemap.xml\n')
     write(destination / '.nojekyll', '')
     shutil.copytree(ROOT / 'site' / 'assets', destination / 'assets', dirs_exist_ok=True)
+    verification = ROOT / 'site' / 'google9b94a1460261425a.html'
+    shutil.copyfile(verification, destination / verification.name)
 
 
 def main():
