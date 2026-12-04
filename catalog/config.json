@@ -1,0 +1,29 @@
+{
+  "repository": "https://github.com/AnandGutte/awesome-agent-skills",
+  "website": "https://anandgutte.github.io/awesome-agent-skills/",
+  "categories": {
+    "engineering": "Software engineering",
+    "automation": "AI and automation",
+    "writing": "Writing and storytelling",
+    "video": "Video and animation",
+    "audio": "Audio and voice generation",
+    "data": "Research and data analysis",
+    "security": "Cybersecurity",
+    "design": "UI/UX and design",
+    "productivity": "Productivity",
+    "qa": "Testing and QA"
+  },
+  "agents": {
+    "claude-code": "Claude Code",
+    "codex": "Codex",
+    "antigravity": "Antigravity",
+    "gemini-cli": "Gemini CLI",
+    "opencode": "OpenCode",
+    "github-copilot": "GitHub Copilot",
+    "cursor": "Cursor",
+    "cline": "Cline",
+    "windsurf": "Windsurf",
+    "kimi-cli": "Kimi Code CLI"
+  },
+  "installer_docs": "https://github.com/vercel-labs/skills/blob/main/docs/agents.md"
+}

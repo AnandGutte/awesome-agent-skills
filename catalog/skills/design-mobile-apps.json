@@ -1,0 +1,36 @@
+{
+  "title": "Design Mobile Apps",
+  "description": "Use the Sleek design workflow to create mobile app screens and implement the designs in React Native or HTML.",
+  "author": "Designed by AI",
+  "repo": "designed-by-ai/skills",
+  "revision": "f47b51b1bccec1eb6394709edd0230db0c32863f",
+  "path": "skills/design-mobile-apps/SKILL.md",
+  "skill": "design-mobile-apps",
+  "category": "design",
+  "origin": "official",
+  "added": "2026-12-04",
+  "license": {
+    "name": "MIT",
+    "path": "LICENSE"
+  },
+  "install": "repo",
+  "agents": {
+    "installer_targets": [
+      "claude-code",
+      "codex",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "github-copilot",
+      "cursor",
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  },
+  "publisher_path": "README.md",
+  "note": "Uses the Sleek API and requires a Sleek API key. Check service costs and permissions."
+}

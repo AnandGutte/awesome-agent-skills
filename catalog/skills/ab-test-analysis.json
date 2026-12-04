@@ -1,0 +1,34 @@
+{
+  "title": "A/B Test Analysis",
+  "description": "Review experiment outcomes, quantify uncertainty, and turn the results into a product recommendation.",
+  "author": "Pawel Huryn",
+  "repo": "phuryn/pm-skills",
+  "revision": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+  "path": "pm-data-analytics/skills/ab-test-analysis/SKILL.md",
+  "skill": "ab-test-analysis",
+  "category": "data",
+  "origin": "community",
+  "added": "2026-12-04",
+  "license": {
+    "name": "MIT",
+    "path": "LICENSE"
+  },
+  "install": "repo",
+  "agents": {
+    "installer_targets": [
+      "claude-code",
+      "codex",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "github-copilot",
+      "cursor",
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  }
+}

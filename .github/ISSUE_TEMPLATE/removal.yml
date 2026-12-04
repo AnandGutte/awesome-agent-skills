@@ -1,0 +1,21 @@
+name: Request removal
+description: Flag an inappropriate, discontinued, duplicated, or incorrectly attributed listing.
+title: "[Removal] "
+labels: [removal]
+body:
+  - type: markdown
+    attributes:
+      value: For sensitive reports, use the private reporting route in SECURITY.md. Keep personal information, credentials, and sensitive reproduction details out of public issues.
+  - type: input
+    id: listing
+    attributes:
+      label: Directory listing or skill source
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Reason for removal
+      description: Include public evidence if it is safe to share.
+    validations:
+      required: true

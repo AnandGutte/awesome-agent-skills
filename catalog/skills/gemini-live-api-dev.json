@@ -1,0 +1,35 @@
+{
+  "title": "Gemini Live API Development",
+  "description": "Build a real-time voice or multimodal session with the Gemini Live API.",
+  "author": "Google Gemini team",
+  "repo": "google-gemini/gemini-skills",
+  "revision": "74ef0a6020769b4ed583c8093179850a16ab9f2a",
+  "path": "skills/gemini-live-api-dev/SKILL.md",
+  "skill": "gemini-live-api-dev",
+  "category": "audio",
+  "origin": "official",
+  "added": "2026-12-04",
+  "license": {
+    "name": "Apache-2.0",
+    "path": "LICENSE"
+  },
+  "install": "repo",
+  "agents": {
+    "installer_targets": [
+      "claude-code",
+      "codex",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "github-copilot",
+      "cursor",
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  },
+  "publisher_path": "README.md"
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Remotion Multimedia",
+  "description": "Combine footage, audio, and images in React video compositions.",
+  "author": "Remotion",
+  "repo": "remotion-dev/skills",
+  "revision": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+  "path": "skills/remotion-multimedia/SKILL.md",
+  "skill": "remotion-multimedia",
+  "category": "video",
+  "origin": "official",
+  "added": "2026-12-04",
+  "license": {
+    "name": "No license found",
+    "path": "README.md"
+  },
+  "install": "repo",
+  "agents": {
+    "documented": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "kimi-cli",
+      "opencode"
+    ],
+    "installer_targets": [
+      "antigravity",
+      "gemini-cli",
+      "github-copilot",
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  },
+  "publisher_path": "README.md",
+  "agents_path": "README.md",
+  "note": "The skill repository publishes installation instructions but no standalone license was found. Remotion’s product licensing is separate."
+}

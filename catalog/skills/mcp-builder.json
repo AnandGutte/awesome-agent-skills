@@ -1,0 +1,38 @@
+{
+  "title": "MCP Builder",
+  "description": "Plan, implement, and evaluate an MCP server with focused tools and clear external API integration.",
+  "author": "Anthropic",
+  "repo": "anthropics/skills",
+  "revision": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+  "path": "skills/mcp-builder/SKILL.md",
+  "skill": "mcp-builder",
+  "category": "automation",
+  "origin": "official",
+  "added": "2026-12-04",
+  "license": {
+    "name": "Apache-2.0",
+    "path": "skills/mcp-builder/LICENSE.txt"
+  },
+  "install": "repo",
+  "agents": {
+    "documented": [
+      "claude-code"
+    ],
+    "installer_targets": [
+      "codex",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "github-copilot",
+      "cursor",
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  },
+  "publisher_path": "README.md",
+  "agents_path": "README.md"
+}

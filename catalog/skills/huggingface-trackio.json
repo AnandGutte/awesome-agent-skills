@@ -1,0 +1,35 @@
+{
+  "title": "Hugging Face Trackio",
+  "description": "Track training runs and visualize experiment metrics with Trackio.",
+  "author": "Hugging Face",
+  "repo": "huggingface/skills",
+  "revision": "b76dfd959d2b2efdd4ccd385df702a962b659cf2",
+  "path": "skills/huggingface-trackio/SKILL.md",
+  "skill": "huggingface-trackio",
+  "category": "data",
+  "origin": "official",
+  "added": "2026-12-04",
+  "license": {
+    "name": "Apache-2.0",
+    "path": "LICENSE"
+  },
+  "install": "repo",
+  "agents": {
+    "installer_targets": [
+      "claude-code",
+      "codex",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "github-copilot",
+      "cursor",
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  },
+  "publisher_path": "README.md"
+}

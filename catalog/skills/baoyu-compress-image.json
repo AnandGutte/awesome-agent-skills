@@ -1,0 +1,34 @@
+{
+  "title": "Baoyu Compress Image",
+  "description": "Compress image files for publishing with a workflow for output formats and quality.",
+  "author": "Jim Liu (Baoyu)",
+  "repo": "JimLiu/baoyu-skills",
+  "revision": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+  "path": "skills/baoyu-compress-image/SKILL.md",
+  "skill": "baoyu-compress-image",
+  "category": "productivity",
+  "origin": "community",
+  "added": "2026-12-04",
+  "license": {
+    "name": "MIT",
+    "path": "LICENSE"
+  },
+  "install": "repo",
+  "agents": {
+    "installer_targets": [
+      "claude-code",
+      "codex",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "github-copilot",
+      "cursor",
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  }
+}

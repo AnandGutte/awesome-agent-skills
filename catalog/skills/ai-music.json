@@ -1,0 +1,36 @@
+{
+  "title": "Gencraft AI Music",
+  "description": "Plan and generate music with the provider’s available models and input controls.",
+  "author": "Gencraft Labs",
+  "repo": "gencraft-labs/skills",
+  "revision": "5d625f59c710d7a33316b50b302b7158cdee5971",
+  "path": "ai-music/SKILL.md",
+  "skill": "ai-music",
+  "category": "audio",
+  "origin": "official",
+  "added": "2026-12-04",
+  "license": {
+    "name": "MIT",
+    "path": "LICENSE"
+  },
+  "install": "repo",
+  "agents": {
+    "installer_targets": [
+      "claude-code",
+      "codex",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "github-copilot",
+      "cursor",
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  },
+  "publisher_path": "README.md",
+  "note": "Uses the RunComfy CLI and paid generation models. No generation was performed for this listing."
+}

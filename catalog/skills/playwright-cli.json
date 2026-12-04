@@ -1,0 +1,36 @@
+{
+  "title": "Microsoft Playwright CLI",
+  "description": "Operate Playwright’s browser CLI for page inspection, interaction, screenshots, and debugging.",
+  "author": "Microsoft Playwright team",
+  "repo": "microsoft/playwright-cli",
+  "revision": "bca79d3697a752a0b7fbfaeb09bcff18b9dab0a2",
+  "path": "skills/playwright-cli/SKILL.md",
+  "skill": "playwright-cli",
+  "category": "qa",
+  "origin": "official",
+  "added": "2026-12-04",
+  "license": {
+    "name": "Apache-2.0",
+    "path": "LICENSE"
+  },
+  "install": "repo",
+  "agents": {
+    "installer_targets": [
+      "claude-code",
+      "codex",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "github-copilot",
+      "cursor",
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  },
+  "publisher_path": "README.md",
+  "note": "This skill guides use of Microsoft’s Playwright CLI. Install the CLI and browser separately using upstream guidance."
+}

@@ -1,0 +1,35 @@
+{
+  "title": "HyperFrames CLI",
+  "description": "Preview, lint, and render HTML video compositions from the command line.",
+  "author": "HeyGen",
+  "repo": "heygen-com/hyperframes",
+  "revision": "9d60d97f81adcd3c0333123bf3654750ae6c8923",
+  "path": "skills/hyperframes-cli/SKILL.md",
+  "skill": "hyperframes-cli",
+  "category": "video",
+  "origin": "official",
+  "added": "2026-12-04",
+  "license": {
+    "name": "Apache-2.0",
+    "path": "LICENSE"
+  },
+  "install": "repo",
+  "agents": {
+    "installer_targets": [
+      "claude-code",
+      "codex",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "github-copilot",
+      "cursor",
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  },
+  "publisher_path": "README.md"
+}

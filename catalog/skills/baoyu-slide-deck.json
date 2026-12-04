@@ -1,0 +1,34 @@
+{
+  "title": "Baoyu Slide Deck",
+  "description": "Outline a presentation and translate individual slide ideas into coordinated visual directions.",
+  "author": "Jim Liu (Baoyu)",
+  "repo": "JimLiu/baoyu-skills",
+  "revision": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+  "path": "skills/baoyu-slide-deck/SKILL.md",
+  "skill": "baoyu-slide-deck",
+  "category": "design",
+  "origin": "community",
+  "added": "2026-12-04",
+  "license": {
+    "name": "MIT",
+    "path": "LICENSE"
+  },
+  "install": "repo",
+  "agents": {
+    "installer_targets": [
+      "claude-code",
+      "codex",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "github-copilot",
+      "cursor",
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  }
+}

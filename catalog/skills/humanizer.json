@@ -1,0 +1,37 @@
+{
+  "title": "Humanizer",
+  "description": "Edit generated prose for more natural phrasing by addressing repetition, inflated claims, and formulaic transitions.",
+  "author": "blader (Siqi Chen)",
+  "repo": "blader/humanizer",
+  "revision": "a32f24407364c74c812b43c15926d638bee1e072",
+  "path": "SKILL.md",
+  "skill": "humanizer",
+  "category": "writing",
+  "origin": "community",
+  "added": "2026-12-04",
+  "license": {
+    "name": "MIT",
+    "path": "LICENSE"
+  },
+  "install": "repo",
+  "agents": {
+    "documented": [
+      "claude-code",
+      "codex",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "github-copilot",
+      "cursor",
+      "windsurf"
+    ],
+    "installer_targets": [
+      "cline"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  },
+  "agents_path": "README.md"
+}

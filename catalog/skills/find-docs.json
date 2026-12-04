@@ -1,0 +1,36 @@
+{
+  "title": "Context7 Find Docs",
+  "description": "Look up framework or library documentation using Context7 as a source for version-aware examples.",
+  "author": "Upstash",
+  "repo": "upstash/context7",
+  "revision": "864b5aaa70c18658aa052de12e7d19ef9ba49cc4",
+  "path": "skills/find-docs/SKILL.md",
+  "skill": "find-docs",
+  "category": "data",
+  "origin": "official",
+  "added": "2026-12-04",
+  "license": {
+    "name": "MIT",
+    "path": "LICENSE"
+  },
+  "install": "repo",
+  "agents": {
+    "installer_targets": [
+      "claude-code",
+      "codex",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "github-copilot",
+      "cursor",
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  },
+  "publisher_path": "README.md",
+  "note": "Uses Context7 search tools for library documentation. Check the upstream package for setup before invoking."
+}

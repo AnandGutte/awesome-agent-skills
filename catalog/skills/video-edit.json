@@ -1,0 +1,36 @@
+{
+  "title": "Gencraft Video Edit",
+  "description": "Select available Gencraft editing workflows for adjustments to existing video footage.",
+  "author": "Gencraft Labs",
+  "repo": "gencraft-labs/skills",
+  "revision": "5d625f59c710d7a33316b50b302b7158cdee5971",
+  "path": "video-edit/SKILL.md",
+  "skill": "video-edit",
+  "category": "video",
+  "origin": "official",
+  "added": "2026-12-04",
+  "license": {
+    "name": "MIT",
+    "path": "LICENSE"
+  },
+  "install": "repo",
+  "agents": {
+    "installer_targets": [
+      "claude-code",
+      "codex",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "github-copilot",
+      "cursor",
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  },
+  "publisher_path": "README.md",
+  "note": "Uses the RunComfy CLI and paid generation models. No generation was performed for this listing."
+}

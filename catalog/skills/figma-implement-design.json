@@ -1,0 +1,40 @@
+{
+  "title": "Figma Implement Design",
+  "description": "Translate Figma design references into implementation using design context, screenshots, and assets.",
+  "author": "Figma (OpenAI catalog)",
+  "repo": "openai/skills",
+  "revision": "49f948faa9258a0c61caceaf225e179651397431",
+  "path": "skills/.curated/figma-implement-design/SKILL.md",
+  "skill": "figma-implement-design",
+  "category": "design",
+  "origin": "official",
+  "added": "2026-12-04",
+  "license": {
+    "name": "Figma Developer Terms",
+    "path": "skills/.curated/figma-implement-design/LICENSE.txt"
+  },
+  "install": "folder",
+  "agents": {
+    "documented": [
+      "codex"
+    ],
+    "installer_targets": [
+      "claude-code",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "github-copilot",
+      "cursor",
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  },
+  "publisher_path": "README.md",
+  "agents_path": "README.md",
+  "note": "OpenAI has deprecated this catalog in favor of openai/plugins. This page documents the legacy skill at its reviewed upstream revision.",
+  "legacy": true
+}

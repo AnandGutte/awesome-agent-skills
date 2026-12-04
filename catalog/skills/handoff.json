@@ -1,0 +1,35 @@
+{
+  "title": "Handoff",
+  "description": "Write a durable summary of current work for another agent to pick up.",
+  "author": "Matt Pocock",
+  "repo": "mattpocock/skills",
+  "revision": "72188b29f453b07d5759c56e303e1542cb1cea92",
+  "path": "skills/productivity/handoff/SKILL.md",
+  "skill": "handoff",
+  "category": "productivity",
+  "origin": "community",
+  "added": "2026-12-04",
+  "license": {
+    "name": "MIT",
+    "path": "LICENSE"
+  },
+  "install": "repo",
+  "agents": {
+    "installer_targets": [
+      "claude-code",
+      "codex",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "github-copilot",
+      "cursor",
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  },
+  "note": "Check upstream setup and related skills for invocation prerequisites. Some workflows are explicitly invoked by name."
+}

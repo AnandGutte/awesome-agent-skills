@@ -1,0 +1,34 @@
+{
+  "title": "Summarize a Meeting",
+  "description": "Turn meeting notes or a transcript into decisions, owners, and follow-up actions.",
+  "author": "Pawel Huryn",
+  "repo": "phuryn/pm-skills",
+  "revision": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+  "path": "pm-execution/skills/summarize-meeting/SKILL.md",
+  "skill": "summarize-meeting",
+  "category": "productivity",
+  "origin": "community",
+  "added": "2026-12-04",
+  "license": {
+    "name": "MIT",
+    "path": "LICENSE"
+  },
+  "install": "repo",
+  "agents": {
+    "installer_targets": [
+      "claude-code",
+      "codex",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "github-copilot",
+      "cursor",
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  }
+}

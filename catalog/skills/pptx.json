@@ -1,0 +1,38 @@
+{
+  "title": "PowerPoint Presentations",
+  "description": "Create, edit, and inspect presentation decks, including layouts and export checks.",
+  "author": "Anthropic",
+  "repo": "anthropics/skills",
+  "revision": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+  "path": "skills/pptx/SKILL.md",
+  "skill": "pptx",
+  "category": "productivity",
+  "origin": "official",
+  "added": "2026-12-04",
+  "license": {
+    "name": "Apache-2.0",
+    "path": "skills/pptx/LICENSE.txt"
+  },
+  "install": "repo",
+  "agents": {
+    "documented": [
+      "claude-code"
+    ],
+    "installer_targets": [
+      "codex",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "github-copilot",
+      "cursor",
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  },
+  "publisher_path": "README.md",
+  "agents_path": "README.md"
+}

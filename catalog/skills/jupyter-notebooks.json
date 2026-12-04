@@ -1,0 +1,30 @@
+{
+  "title": "Codex Jupyter Notebooks",
+  "description": "Build or revise Jupyter notebooks for data analysis with repeatable execution.",
+  "author": "OpenAI",
+  "repo": "openai/plugins",
+  "revision": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+  "path": "plugins/data-analytics/skills/jupyter-notebooks/SKILL.md",
+  "skill": "jupyter-notebooks",
+  "category": "data",
+  "origin": "official",
+  "added": "2026-12-04",
+  "license": {
+    "name": "No license found",
+    "path": "README.md"
+  },
+  "install": "upstream",
+  "agents": {
+    "documented": [
+      "codex"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  },
+  "publisher_path": "plugins/data-analytics/.codex-plugin/plugin.json",
+  "agents_path": "plugins/data-analytics/.codex-plugin/plugin.json",
+  "install_path": "README.md",
+  "note": "Part of OpenAI’s Codex plugin collection. Use the plugin’s documented Codex installation path and review its terms before use."
+}

@@ -1,0 +1,34 @@
+{
+  "title": "Core Web Vitals",
+  "description": "Investigate field and lab signals for loading, interaction responsiveness, and visual stability.",
+  "author": "Addy Osmani",
+  "repo": "addyosmani/web-quality-skills",
+  "revision": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
+  "path": "skills/core-web-vitals/SKILL.md",
+  "skill": "core-web-vitals",
+  "category": "qa",
+  "origin": "community",
+  "added": "2026-12-04",
+  "license": {
+    "name": "MIT",
+    "path": "LICENSE"
+  },
+  "install": "repo",
+  "agents": {
+    "installer_targets": [
+      "claude-code",
+      "codex",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "github-copilot",
+      "cursor",
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  }
+}

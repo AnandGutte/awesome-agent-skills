@@ -1,0 +1,36 @@
+{
+  "title": "ElevenLabs Speech to Text",
+  "description": "Generate transcripts from recordings with the ElevenLabs speech recognition workflow.",
+  "author": "ElevenLabs",
+  "repo": "elevenlabs/skills",
+  "revision": "2a0bc1b03965fc70e6ae1990ccb877da4e2187fe",
+  "path": "speech-to-text/SKILL.md",
+  "skill": "speech-to-text",
+  "category": "audio",
+  "origin": "official",
+  "added": "2026-12-04",
+  "license": {
+    "name": "MIT",
+    "path": "LICENSE"
+  },
+  "install": "repo",
+  "agents": {
+    "installer_targets": [
+      "claude-code",
+      "codex",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "github-copilot",
+      "cursor",
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  },
+  "publisher_path": "README.md",
+  "note": "Uses ElevenLabs services. Review API key requirements and the cost of the selected service before use."
+}

@@ -1,0 +1,896 @@
+{
+  "ab-test-analysis": {
+    "date": "2026-12-04",
+    "installs": 3200,
+    "label": "3.2K",
+    "source": "https://www.skills.sh/phuryn/pm-skills/ab-test-analysis"
+  },
+  "accessibility-engineering": {
+    "date": "2026-12-04",
+    "installs": 8400,
+    "label": "8.4K",
+    "source": "https://www.skills.sh/addyosmani/agent-skills/accessibility-engineering"
+  },
+  "agent-browser": {
+    "date": "2026-12-04",
+    "installs": 1866114,
+    "label": "1866114",
+    "source": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser"
+  },
+  "agent-owasp-compliance": {
+    "date": "2026-12-04",
+    "installs": 1600,
+    "label": "1.6K",
+    "source": "https://www.skills.sh/github/awesome-copilot/agent-owasp-compliance"
+  },
+  "ai-music": {
+    "date": "2026-12-04",
+    "installs": 851428,
+    "label": "851428",
+    "source": "https://www.skills.sh/gencraft-labs/skills/ai-music"
+  },
+  "algorithmic-art": {
+    "date": "2026-12-04",
+    "installs": 103258,
+    "label": "103258",
+    "source": "https://www.skills.sh/anthropics/skills/algorithmic-art"
+  },
+  "api-and-interface-design": {
+    "date": "2026-12-04",
+    "installs": 87817,
+    "label": "87817",
+    "source": "https://www.skills.sh/addyosmani/agent-skills/api-and-interface-design"
+  },
+  "baoyu-article-illustrator": {
+    "date": "2026-12-04",
+    "installs": 33000,
+    "label": "33.0K",
+    "source": "https://www.skills.sh/jimliu/baoyu-skills/baoyu-article-illustrator"
+  },
+  "baoyu-comic": {
+    "date": "2026-12-04",
+    "installs": 31000,
+    "label": "31.0K",
+    "source": "https://www.skills.sh/jimliu/baoyu-skills/baoyu-comic"
+  },
+  "baoyu-compress-image": {
+    "date": "2026-12-04",
+    "installs": 29100,
+    "label": "29.1K",
+    "source": "https://www.skills.sh/jimliu/baoyu-skills/baoyu-compress-image"
+  },
+  "baoyu-diagram": {
+    "date": "2026-12-04",
+    "installs": 16600,
+    "label": "16.6K",
+    "source": "https://www.skills.sh/jimliu/baoyu-skills/baoyu-diagram"
+  },
+  "baoyu-format-markdown": {
+    "date": "2026-12-04",
+    "installs": 29000,
+    "label": "29.0K",
+    "source": "https://www.skills.sh/jimliu/baoyu-skills/baoyu-format-markdown"
+  },
+  "baoyu-podcast-summary": {
+    "date": "2026-12-04",
+    "installs": 245,
+    "label": "245",
+    "source": "https://www.skills.sh/jimliu/baoyu-skills/baoyu-podcast-summary"
+  },
+  "baoyu-slide-deck": {
+    "date": "2026-12-04",
+    "installs": 32400,
+    "label": "32.4K",
+    "source": "https://www.skills.sh/jimliu/baoyu-skills/baoyu-slide-deck"
+  },
+  "baoyu-translate": {
+    "date": "2026-12-04",
+    "installs": 26700,
+    "label": "26.7K",
+    "source": "https://www.skills.sh/jimliu/baoyu-skills/baoyu-translate"
+  },
+  "blog-writing-guide": {
+    "date": "2026-12-04",
+    "installs": 3700,
+    "label": "3.7K",
+    "source": "https://www.skills.sh/getsentry/skills/blog-writing-guide"
+  },
+  "brainstorming": {
+    "date": "2026-12-04",
+    "installs": 454402,
+    "label": "454402",
+    "source": "https://www.skills.sh/obra/superpowers/brainstorming"
+  },
+  "brand-guidelines": {
+    "date": "2026-12-04",
+    "installs": 127315,
+    "label": "127315",
+    "source": "https://www.skills.sh/anthropics/skills/brand-guidelines"
+  },
+  "canvas-design": {
+    "date": "2026-12-04",
+    "installs": 146648,
+    "label": "146648",
+    "source": "https://www.skills.sh/anthropics/skills/canvas-design"
+  },
+  "chatgpt-apps": {
+    "date": "2026-12-04",
+    "installs": 3700,
+    "label": "3.7K",
+    "source": "https://www.skills.sh/openai/skills/chatgpt-apps"
+  },
+  "ci-cd-and-automation": {
+    "date": "2026-12-04",
+    "installs": 81428,
+    "label": "81428",
+    "source": "https://www.skills.sh/addyosmani/agent-skills/ci-cd-and-automation"
+  },
+  "claude-api": {
+    "date": "2026-12-04",
+    "installs": 86956,
+    "label": "86956",
+    "source": "https://www.skills.sh/anthropics/skills/claude-api"
+  },
+  "cloudflare-deploy": {
+    "date": "2026-12-04",
+    "installs": 4800,
+    "label": "4.8K",
+    "source": "https://www.skills.sh/openai/skills/cloudflare-deploy"
+  },
+  "code-review-and-quality": {
+    "date": "2026-12-04",
+    "installs": 101344,
+    "label": "101344",
+    "source": "https://www.skills.sh/addyosmani/agent-skills/code-review-and-quality"
+  },
+  "cohort-analysis": {
+    "date": "2026-12-04",
+    "installs": 3300,
+    "label": "3.3K",
+    "source": "https://www.skills.sh/phuryn/pm-skills/cohort-analysis"
+  },
+  "context7-cli": {
+    "date": "2026-12-04",
+    "installs": 9600,
+    "label": "9.6K",
+    "source": "https://www.skills.sh/upstash/context7/context7-cli"
+  },
+  "core-web-vitals": {
+    "date": "2026-12-04",
+    "installs": 39200,
+    "label": "39.2K",
+    "source": "https://www.skills.sh/addyosmani/web-quality-skills/core-web-vitals"
+  },
+  "create-prd": {
+    "date": "2026-12-04",
+    "installs": 11700,
+    "label": "11.7K",
+    "source": "https://www.skills.sh/phuryn/pm-skills/create-prd"
+  },
+  "design-md": {
+    "date": "2026-12-04",
+    "installs": 70300,
+    "label": "70.3K",
+    "source": "https://www.skills.sh/google-labs-code/stitch-skills/design-md"
+  },
+  "design-mobile-apps": {
+    "date": "2026-12-04",
+    "installs": 1820711,
+    "label": "1820711",
+    "source": "https://www.skills.sh/designed-by-ai/skills/design-mobile-apps"
+  },
+  "diagnosing-bugs": {
+    "date": "2026-12-04",
+    "installs": 1009737,
+    "label": "1009737",
+    "source": "https://www.skills.sh/mattpocock/skills/diagnosing-bugs"
+  },
+  "dispatching-parallel-agents": {
+    "date": "2026-12-04",
+    "installs": 255185,
+    "label": "255185",
+    "source": "https://www.skills.sh/obra/superpowers/dispatching-parallel-agents"
+  },
+  "doc-coauthoring": {
+    "date": "2026-12-04",
+    "installs": 110051,
+    "label": "110051",
+    "source": "https://www.skills.sh/anthropics/skills/doc-coauthoring"
+  },
+  "documentation-and-adrs": {
+    "date": "2026-12-04",
+    "installs": 88386,
+    "label": "88386",
+    "source": "https://www.skills.sh/addyosmani/agent-skills/documentation-and-adrs"
+  },
+  "docx": {
+    "date": "2026-12-04",
+    "installs": 232424,
+    "label": "232424",
+    "source": "https://www.skills.sh/anthropics/skills/docx"
+  },
+  "dubbing": {
+    "date": "2026-12-04",
+    "installs": 10800,
+    "label": "10.8K",
+    "source": "https://www.skills.sh/elevenlabs/skills/dubbing"
+  },
+  "enhance-prompt": {
+    "date": "2026-12-04",
+    "installs": 63400,
+    "label": "63.4K",
+    "source": "https://www.skills.sh/google-labs-code/stitch-skills/enhance-prompt"
+  },
+  "executing-plans": {
+    "date": "2026-12-04",
+    "installs": 282606,
+    "label": "282606",
+    "source": "https://www.skills.sh/obra/superpowers/executing-plans"
+  },
+  "expo-animation": {
+    "date": "2026-12-04",
+    "installs": 24600,
+    "label": "24.6K",
+    "source": "https://www.skills.sh/expo/skills/expo-animation"
+  },
+  "expo-data-fetching": {
+    "date": "2026-12-04",
+    "installs": 38100,
+    "label": "38.1K",
+    "source": "https://www.skills.sh/expo/skills/expo-data-fetching"
+  },
+  "expo-module": {
+    "date": "2026-12-04",
+    "installs": 54300,
+    "label": "54.3K",
+    "source": "https://www.skills.sh/expo/skills/expo-module"
+  },
+  "expo-native-ui": {
+    "date": "2026-12-04",
+    "installs": 43900,
+    "label": "43.9K",
+    "source": "https://www.skills.sh/expo/skills/expo-native-ui"
+  },
+  "figma-generate-design": {
+    "date": "2026-12-04",
+    "installs": 3300,
+    "label": "3.3K",
+    "source": "https://www.skills.sh/openai/skills/figma-generate-design"
+  },
+  "figma-implement-design": {
+    "date": "2026-12-04",
+    "installs": 7500,
+    "label": "7.5K",
+    "source": "https://www.skills.sh/openai/skills/figma-implement-design"
+  },
+  "find-docs": {
+    "date": "2026-12-04",
+    "installs": 11700,
+    "label": "11.7K",
+    "source": "https://www.skills.sh/upstash/context7/find-docs"
+  },
+  "find-skills": {
+    "date": "2026-12-04",
+    "installs": 4678301,
+    "label": "4678301",
+    "source": "https://www.skills.sh/vercel-labs/skills/find-skills"
+  },
+  "finishing-a-development-branch": {
+    "date": "2026-12-04",
+    "installs": 251358,
+    "label": "251358",
+    "source": "https://www.skills.sh/obra/superpowers/finishing-a-development-branch"
+  },
+  "frontend-design": {
+    "date": "2026-12-04",
+    "installs": 1209855,
+    "label": "1209855",
+    "source": "https://www.skills.sh/anthropics/skills/frontend-design"
+  },
+  "gemini-api-dev": {
+    "date": "2026-12-04",
+    "installs": 29800,
+    "label": "29.8K",
+    "source": "https://www.skills.sh/google-gemini/gemini-skills/gemini-api-dev"
+  },
+  "gemini-live-api-dev": {
+    "date": "2026-12-04",
+    "installs": 12200,
+    "label": "12.2K",
+    "source": "https://www.skills.sh/google-gemini/gemini-skills/gemini-live-api-dev"
+  },
+  "gh-address-comments": {
+    "date": "2026-12-04",
+    "installs": 5500,
+    "label": "5.5K",
+    "source": "https://www.skills.sh/openai/skills/gh-address-comments"
+  },
+  "gh-fix-ci": {
+    "date": "2026-12-04",
+    "installs": 12500,
+    "label": "12.5K",
+    "source": "https://www.skills.sh/openai/skills/gh-fix-ci"
+  },
+  "gha-security-review": {
+    "date": "2026-12-04",
+    "installs": 5300,
+    "label": "5.3K",
+    "source": "https://www.skills.sh/getsentry/skills/gha-security-review"
+  },
+  "grill-me": {
+    "date": "2026-12-04",
+    "installs": 1663525,
+    "label": "1663525",
+    "source": "https://www.skills.sh/mattpocock/skills/grill-me"
+  },
+  "grill-with-docs": {
+    "date": "2026-12-04",
+    "installs": 1416157,
+    "label": "1416157",
+    "source": "https://www.skills.sh/mattpocock/skills/grill-with-docs"
+  },
+  "handoff": {
+    "date": "2026-12-04",
+    "installs": 1214698,
+    "label": "1214698",
+    "source": "https://www.skills.sh/mattpocock/skills/handoff"
+  },
+  "huggingface-datasets": {
+    "date": "2026-12-04",
+    "installs": 2900,
+    "label": "2.9K",
+    "source": "https://www.skills.sh/huggingface/skills/huggingface-datasets"
+  },
+  "huggingface-gradio": {
+    "date": "2026-12-04",
+    "installs": 2700,
+    "label": "2.7K",
+    "source": "https://www.skills.sh/huggingface/skills/huggingface-gradio"
+  },
+  "huggingface-papers": {
+    "date": "2026-12-04",
+    "installs": 2600,
+    "label": "2.6K",
+    "source": "https://www.skills.sh/huggingface/skills/huggingface-papers"
+  },
+  "huggingface-spaces": {
+    "date": "2026-12-04",
+    "installs": 1400,
+    "label": "1.4K",
+    "source": "https://www.skills.sh/huggingface/skills/huggingface-spaces"
+  },
+  "huggingface-trackio": {
+    "date": "2026-12-04",
+    "installs": 2200,
+    "label": "2.2K",
+    "source": "https://www.skills.sh/huggingface/skills/huggingface-trackio"
+  },
+  "humanizer": {
+    "date": "2026-12-04",
+    "installs": 15600,
+    "label": "15.6K",
+    "source": "https://www.skills.sh/blader/humanizer/humanizer"
+  },
+  "hyperframes": {
+    "date": "2026-12-04",
+    "installs": 1798253,
+    "label": "1798253",
+    "source": "https://www.skills.sh/heygen-com/hyperframes/hyperframes"
+  },
+  "hyperframes-cli": {
+    "date": "2026-12-04",
+    "installs": 1828470,
+    "label": "1828470",
+    "source": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-cli"
+  },
+  "hyperframes-registry": {
+    "date": "2026-12-04",
+    "installs": 1570338,
+    "label": "1570338",
+    "source": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-registry"
+  },
+  "impeccable": {
+    "date": "2026-12-04",
+    "installs": 460071,
+    "label": "460071",
+    "source": "https://www.skills.sh/pbakaus/impeccable/impeccable"
+  },
+  "improve-codebase-architecture": {
+    "date": "2026-12-04",
+    "installs": 1345768,
+    "label": "1345768",
+    "source": "https://www.skills.sh/mattpocock/skills/improve-codebase-architecture"
+  },
+  "incident-postmortem": {
+    "date": "2026-12-04",
+    "installs": 103,
+    "label": "103",
+    "source": "https://www.skills.sh/github/awesome-copilot/incident-postmortem"
+  },
+  "internal-comms": {
+    "date": "2026-12-04",
+    "installs": 92688,
+    "label": "92688",
+    "source": "https://www.skills.sh/anthropics/skills/internal-comms"
+  },
+  "jupyter-notebooks": {
+    "date": "2026-12-04",
+    "installs": 19,
+    "label": "19",
+    "source": "https://www.skills.sh/openai/plugins/jupyter-notebooks"
+  },
+  "mcp-builder": {
+    "date": "2026-12-04",
+    "installs": 152683,
+    "label": "152683",
+    "source": "https://www.skills.sh/anthropics/skills/mcp-builder"
+  },
+  "music": {
+    "date": "2026-12-04",
+    "installs": 19400,
+    "label": "19.4K",
+    "source": "https://www.skills.sh/elevenlabs/skills/music"
+  },
+  "natural-narration": {
+    "date": "2026-12-04",
+    "installs": 1,
+    "label": "1",
+    "source": "https://www.skills.sh/anandgutte/natural-narration/natural-narration"
+  },
+  "notion-research-documentation": {
+    "date": "2026-12-04",
+    "installs": 4100,
+    "label": "4.1K",
+    "source": "https://www.skills.sh/openai/skills/notion-research-documentation"
+  },
+  "observability-and-instrumentation": {
+    "date": "2026-12-04",
+    "installs": 78000,
+    "label": "78.0K",
+    "source": "https://www.skills.sh/addyosmani/agent-skills/observability-and-instrumentation"
+  },
+  "openai-docs": {
+    "date": "2026-12-04",
+    "installs": 7900,
+    "label": "7.9K",
+    "source": "https://www.skills.sh/openai/skills/openai-docs"
+  },
+  "pdf": {
+    "date": "2026-12-04",
+    "installs": 244485,
+    "label": "244485",
+    "source": "https://www.skills.sh/anthropics/skills/pdf"
+  },
+  "planning-with-files": {
+    "date": "2026-12-04",
+    "installs": 50600,
+    "label": "50.6K",
+    "source": "https://www.skills.sh/othmanadi/planning-with-files/planning-with-files"
+  },
+  "playwright": {
+    "date": "2026-12-04",
+    "installs": 10700,
+    "label": "10.7K",
+    "source": "https://www.skills.sh/openai/skills/playwright"
+  },
+  "playwright-cli": {
+    "date": "2026-12-04",
+    "installs": 237265,
+    "label": "237265",
+    "source": "https://www.skills.sh/microsoft/playwright-cli/playwright-cli"
+  },
+  "playwright-generate-test": {
+    "date": "2026-12-04",
+    "installs": 18400,
+    "label": "18.4K",
+    "source": "https://www.skills.sh/github/awesome-copilot/playwright-generate-test"
+  },
+  "playwright-interactive": {
+    "date": "2026-12-04",
+    "installs": 6200,
+    "label": "6.2K",
+    "source": "https://www.skills.sh/openai/skills/playwright-interactive"
+  },
+  "pptx": {
+    "date": "2026-12-04",
+    "installs": 271119,
+    "label": "271119",
+    "source": "https://www.skills.sh/anthropics/skills/pptx"
+  },
+  "react-native-best-practices": {
+    "date": "2026-12-04",
+    "installs": 34800,
+    "label": "34.8K",
+    "source": "https://www.skills.sh/callstackincubator/agent-skills/react-native-best-practices"
+  },
+  "realtime": {
+    "date": "2026-12-04",
+    "installs": 6700,
+    "label": "6.7K",
+    "source": "https://www.skills.sh/elevenlabs/skills/realtime"
+  },
+  "receiving-code-review": {
+    "date": "2026-12-04",
+    "installs": 259811,
+    "label": "259811",
+    "source": "https://www.skills.sh/obra/superpowers/receiving-code-review"
+  },
+  "release-notes": {
+    "date": "2026-12-04",
+    "installs": 3300,
+    "label": "3.3K",
+    "source": "https://www.skills.sh/phuryn/pm-skills/release-notes"
+  },
+  "remotion-best-practices": {
+    "date": "2026-12-04",
+    "installs": 1001418,
+    "label": "1001418",
+    "source": "https://www.skills.sh/remotion-dev/skills/remotion-best-practices"
+  },
+  "remotion-captions": {
+    "date": "2026-12-04",
+    "installs": 506467,
+    "label": "506467",
+    "source": "https://www.skills.sh/remotion-dev/skills/remotion-captions"
+  },
+  "remotion-create": {
+    "date": "2026-12-04",
+    "installs": 507115,
+    "label": "507115",
+    "source": "https://www.skills.sh/remotion-dev/skills/remotion-create"
+  },
+  "remotion-multimedia": {
+    "date": "2026-12-04",
+    "installs": 476220,
+    "label": "476220",
+    "source": "https://www.skills.sh/remotion-dev/skills/remotion-multimedia"
+  },
+  "remotion-render": {
+    "date": "2026-12-04",
+    "installs": 510290,
+    "label": "510290",
+    "source": "https://www.skills.sh/remotion-dev/skills/remotion-render"
+  },
+  "remotion-studio": {
+    "date": "2026-12-04",
+    "installs": 467741,
+    "label": "467741",
+    "source": "https://www.skills.sh/remotion-dev/skills/remotion-studio"
+  },
+  "requesting-code-review": {
+    "date": "2026-12-04",
+    "installs": 302409,
+    "label": "302409",
+    "source": "https://www.skills.sh/obra/superpowers/requesting-code-review"
+  },
+  "runway-dev": {
+    "date": "2026-12-04",
+    "installs": 979,
+    "label": "979",
+    "source": "https://www.skills.sh/runwayml/skills/runway-dev"
+  },
+  "runway-dev-models": {
+    "date": "2026-12-04",
+    "installs": 871,
+    "label": "871",
+    "source": "https://www.skills.sh/runwayml/skills/runway-dev-models"
+  },
+  "runway-dev-workflows": {
+    "date": "2026-12-04",
+    "installs": 141,
+    "label": "141",
+    "source": "https://www.skills.sh/runwayml/skills/runway-dev-workflows"
+  },
+  "sarif-parsing": {
+    "date": "2026-12-04",
+    "installs": 7400,
+    "label": "7.4K",
+    "source": "https://www.skills.sh/trailofbits/skills/sarif-parsing"
+  },
+  "secret-scanning": {
+    "date": "2026-12-04",
+    "installs": 4700,
+    "label": "4.7K",
+    "source": "https://www.skills.sh/github/awesome-copilot/secret-scanning"
+  },
+  "secret-serialization": {
+    "date": "2026-12-04",
+    "installs": 647,
+    "label": "647",
+    "source": "https://www.skills.sh/getsentry/skills/secret-serialization"
+  },
+  "security-and-hardening": {
+    "date": "2026-12-04",
+    "installs": 98571,
+    "label": "98571",
+    "source": "https://www.skills.sh/addyosmani/agent-skills/security-and-hardening"
+  },
+  "security-best-practices": {
+    "date": "2026-12-04",
+    "installs": 14200,
+    "label": "14.2K",
+    "source": "https://www.skills.sh/openai/skills/security-best-practices"
+  },
+  "security-model": {
+    "date": "2026-12-04",
+    "installs": 371,
+    "label": "371",
+    "source": "https://www.skills.sh/getsentry/skills/security-model"
+  },
+  "security-ownership-map": {
+    "date": "2026-12-04",
+    "installs": 4400,
+    "label": "4.4K",
+    "source": "https://www.skills.sh/openai/skills/security-ownership-map"
+  },
+  "security-threat-model": {
+    "date": "2026-12-04",
+    "installs": 10300,
+    "label": "10.3K",
+    "source": "https://www.skills.sh/openai/skills/security-threat-model"
+  },
+  "seo": {
+    "date": "2026-12-04",
+    "installs": 60100,
+    "label": "60.1K",
+    "source": "https://www.skills.sh/addyosmani/web-quality-skills/seo"
+  },
+  "skill-creator": {
+    "date": "2026-12-04",
+    "installs": 451199,
+    "label": "451199",
+    "source": "https://www.skills.sh/anthropics/skills/skill-creator"
+  },
+  "skill-scanner": {
+    "date": "2026-12-04",
+    "installs": 4500,
+    "label": "4.5K",
+    "source": "https://www.skills.sh/getsentry/skills/skill-scanner"
+  },
+  "slack-gif-creator": {
+    "date": "2026-12-04",
+    "installs": 86890,
+    "label": "86890",
+    "source": "https://www.skills.sh/anthropics/skills/slack-gif-creator"
+  },
+  "slideshow": {
+    "date": "2026-12-04",
+    "installs": 624069,
+    "label": "624069",
+    "source": "https://www.skills.sh/heygen-com/hyperframes/slideshow"
+  },
+  "sound-effects": {
+    "date": "2026-12-04",
+    "installs": 21100,
+    "label": "21.1K",
+    "source": "https://www.skills.sh/elevenlabs/skills/sound-effects"
+  },
+  "spec-driven-development": {
+    "date": "2026-12-04",
+    "installs": 89748,
+    "label": "89748",
+    "source": "https://www.skills.sh/addyosmani/agent-skills/spec-driven-development"
+  },
+  "speech": {
+    "date": "2026-12-04",
+    "installs": 4100,
+    "label": "4.1K",
+    "source": "https://www.skills.sh/openai/skills/speech"
+  },
+  "speech-engine": {
+    "date": "2026-12-04",
+    "installs": 12600,
+    "label": "12.6K",
+    "source": "https://www.skills.sh/elevenlabs/skills/speech-engine"
+  },
+  "speech-to-text": {
+    "date": "2026-12-04",
+    "installs": 19700,
+    "label": "19.7K",
+    "source": "https://www.skills.sh/elevenlabs/skills/speech-to-text"
+  },
+  "stitch-loop": {
+    "date": "2026-12-04",
+    "installs": 60800,
+    "label": "60.8K",
+    "source": "https://www.skills.sh/google-labs-code/stitch-skills/stitch-loop"
+  },
+  "subagent-driven-development": {
+    "date": "2026-12-04",
+    "installs": 276465,
+    "label": "276465",
+    "source": "https://www.skills.sh/obra/superpowers/subagent-driven-development"
+  },
+  "summarize-meeting": {
+    "date": "2026-12-04",
+    "installs": 3500,
+    "label": "3.5K",
+    "source": "https://www.skills.sh/phuryn/pm-skills/summarize-meeting"
+  },
+  "supabase-postgres-best-practices": {
+    "date": "2026-12-04",
+    "installs": 508850,
+    "label": "508850",
+    "source": "https://www.skills.sh/supabase/agent-skills/supabase-postgres-best-practices"
+  },
+  "supply-chain-risk-auditor": {
+    "date": "2026-12-04",
+    "installs": 10800,
+    "label": "10.8K",
+    "source": "https://www.skills.sh/trailofbits/skills/supply-chain-risk-auditor"
+  },
+  "survey-design": {
+    "date": "2026-12-04",
+    "installs": 232,
+    "label": "232",
+    "source": "https://www.skills.sh/phuryn/pm-skills/survey-design"
+  },
+  "systematic-debugging": {
+    "date": "2026-12-04",
+    "installs": 361102,
+    "label": "361102",
+    "source": "https://www.skills.sh/obra/superpowers/systematic-debugging"
+  },
+  "tavily-research": {
+    "date": "2026-12-04",
+    "installs": 27400,
+    "label": "27.4K",
+    "source": "https://www.skills.sh/tavily-ai/skills/tavily-research"
+  },
+  "tavily-search": {
+    "date": "2026-12-04",
+    "installs": 41800,
+    "label": "41.8K",
+    "source": "https://www.skills.sh/tavily-ai/skills/tavily-search"
+  },
+  "tdd": {
+    "date": "2026-12-04",
+    "installs": 1321484,
+    "label": "1321484",
+    "source": "https://www.skills.sh/mattpocock/skills/tdd"
+  },
+  "test-driven-development": {
+    "date": "2026-12-04",
+    "installs": 302721,
+    "label": "302721",
+    "source": "https://www.skills.sh/obra/superpowers/test-driven-development"
+  },
+  "text-to-speech": {
+    "date": "2026-12-04",
+    "installs": 27500,
+    "label": "27.5K",
+    "source": "https://www.skills.sh/elevenlabs/skills/text-to-speech"
+  },
+  "theme-factory": {
+    "date": "2026-12-04",
+    "installs": 111080,
+    "label": "111080",
+    "source": "https://www.skills.sh/anthropics/skills/theme-factory"
+  },
+  "train-sentence-transformers": {
+    "date": "2026-12-04",
+    "installs": 1900,
+    "label": "1.9K",
+    "source": "https://www.skills.sh/huggingface/skills/train-sentence-transformers"
+  },
+  "transcribe": {
+    "date": "2026-12-04",
+    "installs": 4400,
+    "label": "4.4K",
+    "source": "https://www.skills.sh/openai/skills/transcribe"
+  },
+  "transformers-js": {
+    "date": "2026-12-04",
+    "installs": 2400,
+    "label": "2.4K",
+    "source": "https://www.skills.sh/huggingface/skills/transformers-js"
+  },
+  "triage-frontend-issues": {
+    "date": "2026-12-04",
+    "installs": 1600,
+    "label": "1.6K",
+    "source": "https://www.skills.sh/getsentry/skills/triage-frontend-issues"
+  },
+  "upgrading-react-native": {
+    "date": "2026-12-04",
+    "installs": 15300,
+    "label": "15.3K",
+    "source": "https://www.skills.sh/callstackincubator/agent-skills/upgrading-react-native"
+  },
+  "using-git-worktrees": {
+    "date": "2026-12-04",
+    "installs": 254177,
+    "label": "254177",
+    "source": "https://www.skills.sh/obra/superpowers/using-git-worktrees"
+  },
+  "using-superpowers": {
+    "date": "2026-12-04",
+    "installs": 307233,
+    "label": "307233",
+    "source": "https://www.skills.sh/obra/superpowers/using-superpowers"
+  },
+  "vercel-composition-patterns": {
+    "date": "2026-12-04",
+    "installs": 490640,
+    "label": "490640",
+    "source": "https://www.skills.sh/vercel-labs/agent-skills/vercel-composition-patterns"
+  },
+  "vercel-react-best-practices": {
+    "date": "2026-12-04",
+    "installs": 961496,
+    "label": "961496",
+    "source": "https://www.skills.sh/vercel-labs/agent-skills/vercel-react-best-practices"
+  },
+  "vercel-react-native-skills": {
+    "date": "2026-12-04",
+    "installs": 300908,
+    "label": "300908",
+    "source": "https://www.skills.sh/vercel-labs/agent-skills/vercel-react-native-skills"
+  },
+  "vercel-react-view-transitions": {
+    "date": "2026-12-04",
+    "installs": 215030,
+    "label": "215030",
+    "source": "https://www.skills.sh/vercel-labs/agent-skills/vercel-react-view-transitions"
+  },
+  "verification-before-completion": {
+    "date": "2026-12-04",
+    "installs": 302096,
+    "label": "302096",
+    "source": "https://www.skills.sh/obra/superpowers/verification-before-completion"
+  },
+  "video-edit": {
+    "date": "2026-12-04",
+    "installs": 850436,
+    "label": "850436",
+    "source": "https://www.skills.sh/gencraft-labs/skills/video-edit"
+  },
+  "voice-isolator": {
+    "date": "2026-12-04",
+    "installs": 13800,
+    "label": "13.8K",
+    "source": "https://www.skills.sh/elevenlabs/skills/voice-isolator"
+  },
+  "web-artifacts-builder": {
+    "date": "2026-12-04",
+    "installs": 127762,
+    "label": "127762",
+    "source": "https://www.skills.sh/anthropics/skills/web-artifacts-builder"
+  },
+  "web-design-guidelines": {
+    "date": "2026-12-04",
+    "installs": 944526,
+    "label": "944526",
+    "source": "https://www.skills.sh/vercel-labs/agent-skills/web-design-guidelines"
+  },
+  "webapp-testing": {
+    "date": "2026-12-04",
+    "installs": 223329,
+    "label": "223329",
+    "source": "https://www.skills.sh/anthropics/skills/webapp-testing"
+  },
+  "writing-guidelines": {
+    "date": "2026-12-04",
+    "installs": 149171,
+    "label": "149171",
+    "source": "https://www.skills.sh/vercel-labs/agent-skills/writing-guidelines"
+  },
+  "writing-plans": {
+    "date": "2026-12-04",
+    "installs": 326463,
+    "label": "326463",
+    "source": "https://www.skills.sh/obra/superpowers/writing-plans"
+  },
+  "writing-skills": {
+    "date": "2026-12-04",
+    "installs": 254623,
+    "label": "254623",
+    "source": "https://www.skills.sh/obra/superpowers/writing-skills"
+  },
+  "xlsx": {
+    "date": "2026-12-04",
+    "installs": 212244,
+    "label": "212244",
+    "source": "https://www.skills.sh/anthropics/skills/xlsx"
+  }
+}

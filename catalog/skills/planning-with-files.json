@@ -1,0 +1,38 @@
+{
+  "title": "Planning with Files",
+  "description": "Keep persistent plans, research findings, and progress notes for long-running agent tasks.",
+  "author": "Othman Adi",
+  "repo": "OthmanAdi/planning-with-files",
+  "revision": "d2ad4277f0adc69f4b69444e53411e989ee4f997",
+  "path": "skills/planning-with-files/SKILL.md",
+  "skill": "planning-with-files",
+  "category": "productivity",
+  "origin": "community",
+  "added": "2026-12-04",
+  "license": {
+    "name": "MIT",
+    "path": "LICENSE"
+  },
+  "install": "repo",
+  "agents": {
+    "documented": [
+      "claude-code",
+      "codex",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "github-copilot",
+      "cursor"
+    ],
+    "installer_targets": [
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  },
+  "agents_path": "README.md",
+  "note": "The command installs the standalone skill. Consult the upstream setup guide for agent-specific hooks and plugins."
+}

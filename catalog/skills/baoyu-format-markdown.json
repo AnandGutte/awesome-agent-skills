@@ -1,0 +1,34 @@
+{
+  "title": "Baoyu Format Markdown",
+  "description": "Polish the structure and presentation of existing Markdown for publication.",
+  "author": "Jim Liu (Baoyu)",
+  "repo": "JimLiu/baoyu-skills",
+  "revision": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+  "path": "skills/baoyu-format-markdown/SKILL.md",
+  "skill": "baoyu-format-markdown",
+  "category": "writing",
+  "origin": "community",
+  "added": "2026-12-04",
+  "license": {
+    "name": "MIT",
+    "path": "LICENSE"
+  },
+  "install": "repo",
+  "agents": {
+    "installer_targets": [
+      "claude-code",
+      "codex",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "github-copilot",
+      "cursor",
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  }
+}

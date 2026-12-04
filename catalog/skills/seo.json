@@ -1,0 +1,34 @@
+{
+  "title": "Web SEO Review",
+  "description": "Review a site’s crawlability, metadata, internal links, and search-oriented page markup.",
+  "author": "Addy Osmani",
+  "repo": "addyosmani/web-quality-skills",
+  "revision": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
+  "path": "skills/seo/SKILL.md",
+  "skill": "seo",
+  "category": "design",
+  "origin": "community",
+  "added": "2026-12-04",
+  "license": {
+    "name": "MIT",
+    "path": "LICENSE"
+  },
+  "install": "repo",
+  "agents": {
+    "installer_targets": [
+      "claude-code",
+      "codex",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "github-copilot",
+      "cursor",
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "title": "Agent OWASP Compliance",
+  "description": "Review agent applications against OWASP guidance and document defensive gaps and remediations.",
+  "author": "Awesome Copilot community contributors",
+  "repo": "github/awesome-copilot",
+  "revision": "43a11657b19afaa96568f4736a14f80583b8f583",
+  "path": "skills/agent-owasp-compliance/SKILL.md",
+  "skill": "agent-owasp-compliance",
+  "category": "security",
+  "origin": "community",
+  "added": "2026-12-04",
+  "license": {
+    "name": "MIT",
+    "path": "LICENSE"
+  },
+  "install": "repo",
+  "agents": {
+    "documented": [
+      "github-copilot"
+    ],
+    "installer_targets": [
+      "claude-code",
+      "codex",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "cursor",
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  },
+  "agents_path": "README.md"
+}

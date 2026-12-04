@@ -1,0 +1,34 @@
+{
+  "title": "API and Interface Design",
+  "description": "Define stable contracts and evolve API shapes with compatibility and long-term maintenance in view.",
+  "author": "Addy Osmani",
+  "repo": "addyosmani/agent-skills",
+  "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+  "path": "skills/api-and-interface-design/SKILL.md",
+  "skill": "api-and-interface-design",
+  "category": "engineering",
+  "origin": "community",
+  "added": "2026-12-04",
+  "license": {
+    "name": "MIT",
+    "path": "LICENSE"
+  },
+  "install": "repo",
+  "agents": {
+    "installer_targets": [
+      "claude-code",
+      "codex",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "github-copilot",
+      "cursor",
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  }
+}

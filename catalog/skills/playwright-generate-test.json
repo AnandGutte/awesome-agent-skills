@@ -1,0 +1,37 @@
+{
+  "title": "Playwright Generate Test",
+  "description": "Turn an observed browser interaction into a Playwright test with meaningful assertions.",
+  "author": "Awesome Copilot community contributors",
+  "repo": "github/awesome-copilot",
+  "revision": "43a11657b19afaa96568f4736a14f80583b8f583",
+  "path": "skills/playwright-generate-test/SKILL.md",
+  "skill": "playwright-generate-test",
+  "category": "qa",
+  "origin": "community",
+  "added": "2026-12-04",
+  "license": {
+    "name": "MIT",
+    "path": "LICENSE"
+  },
+  "install": "repo",
+  "agents": {
+    "documented": [
+      "github-copilot"
+    ],
+    "installer_targets": [
+      "claude-code",
+      "codex",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "cursor",
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  },
+  "agents_path": "README.md"
+}

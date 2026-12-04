@@ -1,0 +1,34 @@
+{
+  "title": "Documentation and ADRs",
+  "description": "Record architectural decisions, tradeoffs, and operational guidance close to the work they describe.",
+  "author": "Addy Osmani",
+  "repo": "addyosmani/agent-skills",
+  "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+  "path": "skills/documentation-and-adrs/SKILL.md",
+  "skill": "documentation-and-adrs",
+  "category": "writing",
+  "origin": "community",
+  "added": "2026-12-04",
+  "license": {
+    "name": "MIT",
+    "path": "LICENSE"
+  },
+  "install": "repo",
+  "agents": {
+    "installer_targets": [
+      "claude-code",
+      "codex",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "github-copilot",
+      "cursor",
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Address GitHub Review Comments",
+  "description": "Gather pull request feedback with GitHub CLI and work through the comments selected by the user.",
+  "author": "OpenAI",
+  "repo": "openai/skills",
+  "revision": "49f948faa9258a0c61caceaf225e179651397431",
+  "path": "skills/.curated/gh-address-comments/SKILL.md",
+  "skill": "gh-address-comments",
+  "category": "productivity",
+  "origin": "official",
+  "added": "2026-12-04",
+  "license": {
+    "name": "Apache-2.0",
+    "path": "skills/.curated/gh-address-comments/LICENSE.txt"
+  },
+  "install": "folder",
+  "agents": {
+    "documented": [
+      "codex"
+    ],
+    "installer_targets": [
+      "claude-code",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "github-copilot",
+      "cursor",
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  },
+  "publisher_path": "README.md",
+  "agents_path": "README.md",
+  "note": "OpenAI has deprecated this catalog in favor of openai/plugins. This page documents the legacy skill at its reviewed upstream revision.",
+  "legacy": true
+}

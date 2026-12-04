@@ -1,0 +1,40 @@
+{
+  "title": "Security Threat Model",
+  "description": "Document assets, trust boundaries, threats, and mitigations for a repository.",
+  "author": "OpenAI",
+  "repo": "openai/skills",
+  "revision": "49f948faa9258a0c61caceaf225e179651397431",
+  "path": "skills/.curated/security-threat-model/SKILL.md",
+  "skill": "security-threat-model",
+  "category": "security",
+  "origin": "official",
+  "added": "2026-12-04",
+  "license": {
+    "name": "Apache-2.0",
+    "path": "skills/.curated/security-threat-model/LICENSE.txt"
+  },
+  "install": "folder",
+  "agents": {
+    "documented": [
+      "codex"
+    ],
+    "installer_targets": [
+      "claude-code",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "github-copilot",
+      "cursor",
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  },
+  "publisher_path": "README.md",
+  "agents_path": "README.md",
+  "note": "OpenAI has deprecated this catalog in favor of openai/plugins. This page documents the legacy skill at its reviewed upstream revision.",
+  "legacy": true
+}

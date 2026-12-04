@@ -1,0 +1,35 @@
+{
+  "title": "Callstack React Native Best Practices",
+  "description": "Investigate React Native performance in rendering, animation, lists, and native integration.",
+  "author": "Callstack",
+  "repo": "callstackincubator/agent-skills",
+  "revision": "59e9d17446a248b21d86f078fcd0bd2d36db1ca4",
+  "path": "skills/react-native-best-practices/SKILL.md",
+  "skill": "react-native-best-practices",
+  "category": "engineering",
+  "origin": "official",
+  "added": "2026-12-04",
+  "license": {
+    "name": "MIT",
+    "path": "LICENSE"
+  },
+  "install": "repo",
+  "agents": {
+    "installer_targets": [
+      "claude-code",
+      "codex",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "github-copilot",
+      "cursor",
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  },
+  "publisher_path": "README.md"
+}

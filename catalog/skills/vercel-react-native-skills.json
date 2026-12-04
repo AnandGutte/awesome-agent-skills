@@ -1,0 +1,35 @@
+{
+  "title": "Vercel React Native Skills",
+  "description": "Apply practical performance and interaction patterns to React Native and Expo apps.",
+  "author": "Vercel",
+  "repo": "vercel-labs/agent-skills",
+  "revision": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+  "path": "skills/react-native-skills/SKILL.md",
+  "skill": "vercel-react-native-skills",
+  "category": "engineering",
+  "origin": "official",
+  "added": "2026-12-04",
+  "license": {
+    "name": "MIT",
+    "path": "skills/react-native-skills/SKILL.md"
+  },
+  "install": "repo",
+  "agents": {
+    "installer_targets": [
+      "claude-code",
+      "codex",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "github-copilot",
+      "cursor",
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  },
+  "publisher_path": "README.md"
+}

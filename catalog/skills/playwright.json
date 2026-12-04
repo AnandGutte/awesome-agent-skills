@@ -1,0 +1,40 @@
+{
+  "title": "Playwright for Codex",
+  "description": "Drive a browser from the terminal to inspect web flows, take screenshots, and diagnose UI behavior.",
+  "author": "OpenAI",
+  "repo": "openai/skills",
+  "revision": "49f948faa9258a0c61caceaf225e179651397431",
+  "path": "skills/.curated/playwright/SKILL.md",
+  "skill": "playwright",
+  "category": "qa",
+  "origin": "official",
+  "added": "2026-12-04",
+  "license": {
+    "name": "Apache-2.0",
+    "path": "skills/.curated/playwright/LICENSE.txt"
+  },
+  "install": "folder",
+  "agents": {
+    "documented": [
+      "codex"
+    ],
+    "installer_targets": [
+      "claude-code",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "github-copilot",
+      "cursor",
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  },
+  "publisher_path": "README.md",
+  "agents_path": "README.md",
+  "note": "OpenAI has deprecated this catalog in favor of openai/plugins. This page documents the legacy skill at its reviewed upstream revision.",
+  "legacy": true
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Superpowers Executing Plans",
+  "description": "Carry out an existing implementation plan with checkpoints and verification along the way.",
+  "author": "Jesse Vincent and Superpowers contributors",
+  "repo": "obra/superpowers",
+  "revision": "22f0b463e7a5e579904dd6211a520321035526f7",
+  "path": "skills/executing-plans/SKILL.md",
+  "skill": "executing-plans",
+  "category": "productivity",
+  "origin": "community",
+  "added": "2026-12-04",
+  "license": {
+    "name": "MIT",
+    "path": "LICENSE"
+  },
+  "install": "repo",
+  "agents": {
+    "documented": [
+      "claude-code",
+      "codex",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "github-copilot",
+      "cursor"
+    ],
+    "installer_targets": [
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  },
+  "agents_path": "README.md",
+  "note": "The upstream plugin includes integrations and hooks for supported agents. The command shown selects the standalone skill; some workflows depend on companion skills or hooks."
+}

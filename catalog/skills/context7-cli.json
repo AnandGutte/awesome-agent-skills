@@ -1,0 +1,39 @@
+{
+  "title": "Context7 CLI",
+  "description": "Use the Context7 command-line workflow to locate library documentation and retrieve relevant examples.",
+  "author": "Upstash",
+  "repo": "upstash/context7",
+  "revision": "864b5aaa70c18658aa052de12e7d19ef9ba49cc4",
+  "path": "skills/context7-cli/SKILL.md",
+  "skill": "context7-cli",
+  "category": "data",
+  "origin": "official",
+  "added": "2026-12-04",
+  "license": {
+    "name": "MIT",
+    "path": "LICENSE"
+  },
+  "install": "repo",
+  "agents": {
+    "documented": [
+      "claude-code",
+      "cursor",
+      "opencode"
+    ],
+    "installer_targets": [
+      "codex",
+      "antigravity",
+      "gemini-cli",
+      "github-copilot",
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  },
+  "publisher_path": "README.md",
+  "agents_path": "README.md",
+  "note": "Uses the Context7 CLI. Set up upstream account credentials or OAuth where required. The linked package is an Agent Skill."
+}

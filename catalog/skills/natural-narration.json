@@ -1,0 +1,73 @@
+{
+  "title": "Natural Narration",
+  "description": "Write and revise voiceover scripts for documentaries, explainers, and videos while preserving facts and improving spoken rhythm.",
+  "author": "Anand Gutte",
+  "repo": "AnandGutte/natural-narration",
+  "revision": "14be31763ddf54830704054951133ac6ff560d56",
+  "path": "skills/natural-narration/SKILL.md",
+  "skill": "natural-narration",
+  "category": "writing",
+  "origin": "community",
+  "added": "2026-12-04",
+  "license": {
+    "name": "CC-BY-4.0",
+    "path": "skills/natural-narration/LICENSE"
+  },
+  "install": "repo",
+  "agents": {
+    "documented": [
+      "claude-code",
+      "codex",
+      "antigravity",
+      "github-copilot"
+    ],
+    "installer_targets": [
+      "gemini-cli",
+      "opencode",
+      "cursor",
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04",
+    "benchmark": {
+      "path": "benchmarks/README.md",
+      "by": "publisher",
+      "scope": "Small paired, text-only evaluation with three documentary samples and one evaluator. It does not measure audio quality."
+    },
+    "installation_tests": [
+      {
+        "agent": "codex",
+        "version": "0.166.0",
+        "date": "2026-12-04",
+        "path": "benchmarks/results/v1.0.0/agents.json",
+        "by": "publisher"
+      },
+      {
+        "agent": "claude-code",
+        "version": "2.1.332",
+        "date": "2026-12-04",
+        "path": "benchmarks/results/v1.0.0/agents.json",
+        "by": "publisher"
+      },
+      {
+        "agent": "antigravity",
+        "version": "1.5.24",
+        "date": "2026-12-04",
+        "path": "benchmarks/results/v1.0.0/agents.json",
+        "by": "publisher"
+      },
+      {
+        "agent": "github-copilot",
+        "version": "1.0.112",
+        "date": "2026-12-04",
+        "path": "benchmarks/results/v1.0.0/agents.json",
+        "by": "publisher"
+      }
+    ]
+  },
+  "agents_path": "README.md",
+  "maintainer_authored": true
+}

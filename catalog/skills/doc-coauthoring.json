@@ -1,0 +1,38 @@
+{
+  "title": "Document Co-authoring",
+  "description": "Gather context, draft a document in sections, and check readability from a fresh reader’s perspective.",
+  "author": "Anthropic",
+  "repo": "anthropics/skills",
+  "revision": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+  "path": "skills/doc-coauthoring/SKILL.md",
+  "skill": "doc-coauthoring",
+  "category": "writing",
+  "origin": "official",
+  "added": "2026-12-04",
+  "license": {
+    "name": "No license found",
+    "path": "README.md"
+  },
+  "install": "repo",
+  "agents": {
+    "documented": [
+      "claude-code"
+    ],
+    "installer_targets": [
+      "codex",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "github-copilot",
+      "cursor",
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  },
+  "publisher_path": "README.md",
+  "agents_path": "README.md"
+}

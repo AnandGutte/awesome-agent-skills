@@ -1,0 +1,43 @@
+name: Validate catalog
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: Validate metadata and site
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+      - run: python3 scripts/quality.py metadata
+      - run: python3 scripts/build.py --check
+      - run: python3 scripts/check_site.py
+      - run: node --check site/assets/site.js
+      - name: Check links for changed listings
+        if: github.event_name == 'pull_request'
+        shell: bash
+        run: |
+          git diff --no-renames -z --name-only --diff-filter=AM HEAD^1 HEAD -- catalog/skills/ > "$RUNNER_TEMP/changed-listings"
+          mapfile -d '' -t files < "$RUNNER_TEMP/changed-listings"
+          ids=()
+          for file in "${files[@]}"; do
+            name=${file##*/}
+            ids+=("${name%.json}")
+          done
+          if (( ${#ids[@]} )); then
+            python3 scripts/quality.py links --ids "${ids[@]}"
+          fi

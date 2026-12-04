@@ -1,0 +1,39 @@
+{
+  "title": "Claude API",
+  "description": "Choose the right Anthropic SDK patterns for Claude messages, tools, and application integrations.",
+  "author": "Anthropic",
+  "repo": "anthropics/skills",
+  "revision": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+  "path": "skills/claude-api/SKILL.md",
+  "skill": "claude-api",
+  "category": "automation",
+  "origin": "official",
+  "added": "2026-12-04",
+  "license": {
+    "name": "Apache-2.0",
+    "path": "skills/claude-api/LICENSE.txt"
+  },
+  "install": "repo",
+  "agents": {
+    "documented": [
+      "claude-code"
+    ],
+    "installer_targets": [
+      "codex",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "github-copilot",
+      "cursor",
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  },
+  "publisher_path": "README.md",
+  "agents_path": "README.md",
+  "note": "Requires Anthropic API access to run API examples. Review credential and cost requirements."
+}

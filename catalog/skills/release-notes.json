@@ -1,0 +1,34 @@
+{
+  "title": "Product Release Notes",
+  "description": "Translate changes into concise release notes focused on the customer impact.",
+  "author": "Pawel Huryn",
+  "repo": "phuryn/pm-skills",
+  "revision": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+  "path": "pm-execution/skills/release-notes/SKILL.md",
+  "skill": "release-notes",
+  "category": "writing",
+  "origin": "community",
+  "added": "2026-12-04",
+  "license": {
+    "name": "MIT",
+    "path": "LICENSE"
+  },
+  "install": "repo",
+  "agents": {
+    "installer_targets": [
+      "claude-code",
+      "codex",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "github-copilot",
+      "cursor",
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  }
+}

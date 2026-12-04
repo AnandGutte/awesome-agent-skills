@@ -1,0 +1,38 @@
+{
+  "title": "Frontend Design",
+  "description": "Build distinctive, production-oriented web interfaces with deliberate typography, layout, color, and motion.",
+  "author": "Anthropic",
+  "repo": "anthropics/skills",
+  "revision": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+  "path": "skills/frontend-design/SKILL.md",
+  "skill": "frontend-design",
+  "category": "design",
+  "origin": "official",
+  "added": "2026-12-04",
+  "license": {
+    "name": "Apache-2.0",
+    "path": "skills/frontend-design/LICENSE.txt"
+  },
+  "install": "repo",
+  "agents": {
+    "documented": [
+      "claude-code"
+    ],
+    "installer_targets": [
+      "codex",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "github-copilot",
+      "cursor",
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  },
+  "publisher_path": "README.md",
+  "agents_path": "README.md"
+}

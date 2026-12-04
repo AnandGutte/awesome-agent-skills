@@ -1,0 +1,40 @@
+{
+  "title": "OpenAI Text to Speech",
+  "description": "Produce spoken audio and voiceover drafts with the OpenAI Audio API and built-in voices.",
+  "author": "OpenAI",
+  "repo": "openai/skills",
+  "revision": "49f948faa9258a0c61caceaf225e179651397431",
+  "path": "skills/.curated/speech/SKILL.md",
+  "skill": "speech",
+  "category": "audio",
+  "origin": "official",
+  "added": "2026-12-04",
+  "license": {
+    "name": "Apache-2.0",
+    "path": "skills/.curated/speech/LICENSE.txt"
+  },
+  "install": "folder",
+  "agents": {
+    "documented": [
+      "codex"
+    ],
+    "installer_targets": [
+      "claude-code",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "github-copilot",
+      "cursor",
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  },
+  "publisher_path": "README.md",
+  "agents_path": "README.md",
+  "note": "OpenAI’s legacy Codex skill guides Audio API use. Requests require credentials and may incur usage charges. See openai/plugins for current examples.",
+  "legacy": true
+}

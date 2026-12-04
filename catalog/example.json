@@ -1,0 +1,21 @@
+{
+  "title": "Plain-language Skill Name",
+  "description": "Describe one concrete task the skill helps accomplish in your own words.",
+  "author": "Publisher or author",
+  "repo": "owner/repository",
+  "revision": "0000000000000000000000000000000000000000",
+  "path": "skills/skill-name/SKILL.md",
+  "skill": "skill-name",
+  "category": "engineering",
+  "origin": "community",
+  "added": "2026-12-04",
+  "license": {
+    "name": "MIT",
+    "path": "LICENSE"
+  },
+  "install": "repo",
+  "agents": {},
+  "verification": {
+    "status": "community-submitted"
+  }
+}

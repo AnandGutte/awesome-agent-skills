@@ -1,0 +1,35 @@
+{
+  "title": "Vercel Web Design Guidelines",
+  "description": "Review interface code against Vercel’s published guidance on interaction, accessibility, and visual details.",
+  "author": "Vercel",
+  "repo": "vercel-labs/agent-skills",
+  "revision": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+  "path": "skills/web-design-guidelines/SKILL.md",
+  "skill": "web-design-guidelines",
+  "category": "design",
+  "origin": "official",
+  "added": "2026-12-04",
+  "license": {
+    "name": "MIT",
+    "path": "README.md"
+  },
+  "install": "repo",
+  "agents": {
+    "installer_targets": [
+      "claude-code",
+      "codex",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "github-copilot",
+      "cursor",
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  },
+  "publisher_path": "README.md"
+}

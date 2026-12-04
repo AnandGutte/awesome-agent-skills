@@ -1,0 +1,38 @@
+{
+  "title": "Impeccable",
+  "description": "Design and refine interfaces with practical guidance on typography, contrast, spacing, and interaction.",
+  "author": "Paul Bakaus",
+  "repo": "pbakaus/impeccable",
+  "revision": "c709980c8075c30e8b70c964dc52f85d98ba9198",
+  "path": "plugin/skills/impeccable/SKILL.md",
+  "skill": "impeccable",
+  "category": "design",
+  "origin": "community",
+  "added": "2026-12-04",
+  "license": {
+    "name": "Apache-2.0",
+    "path": "LICENSE"
+  },
+  "install": "repo",
+  "agents": {
+    "documented": [
+      "claude-code",
+      "codex",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "github-copilot",
+      "cursor"
+    ],
+    "installer_targets": [
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  },
+  "agents_path": "README.md",
+  "note": "Upstream offers its own installer and optional design hook. Use the upstream guide for full integration."
+}

@@ -1,0 +1,36 @@
+{
+  "title": "Tavily Search",
+  "description": "Find relevant web sources through Tavily and adjust query scope for the research question.",
+  "author": "Tavily",
+  "repo": "tavily-ai/skills",
+  "revision": "7805c202e844e1542d54a2458dbcec8e08245eef",
+  "path": "skills/core/tavily-search/SKILL.md",
+  "skill": "tavily-search",
+  "category": "data",
+  "origin": "official",
+  "added": "2026-12-04",
+  "license": {
+    "name": "MIT",
+    "path": "LICENSE"
+  },
+  "install": "repo",
+  "agents": {
+    "installer_targets": [
+      "claude-code",
+      "codex",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "github-copilot",
+      "cursor",
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  },
+  "publisher_path": "README.md",
+  "note": "Uses Tavily services and requires account or API access for the documented workflows."
+}

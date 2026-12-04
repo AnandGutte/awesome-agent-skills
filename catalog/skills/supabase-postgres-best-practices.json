@@ -1,0 +1,35 @@
+{
+  "title": "Supabase Postgres Best Practices",
+  "description": "Review Postgres queries, schema, indexes, and connection behavior in Supabase projects.",
+  "author": "Supabase",
+  "repo": "supabase/agent-skills",
+  "revision": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+  "path": "skills/supabase-postgres-best-practices/SKILL.md",
+  "skill": "supabase-postgres-best-practices",
+  "category": "engineering",
+  "origin": "official",
+  "added": "2026-12-04",
+  "license": {
+    "name": "MIT",
+    "path": "LICENSE"
+  },
+  "install": "repo",
+  "agents": {
+    "installer_targets": [
+      "claude-code",
+      "codex",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "github-copilot",
+      "cursor",
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  },
+  "publisher_path": "README.md"
+}

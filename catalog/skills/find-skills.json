@@ -1,0 +1,35 @@
+{
+  "title": "Find Skills",
+  "description": "Find existing Agent Skills for a task using the Skills CLI’s discovery workflow.",
+  "author": "Vercel",
+  "repo": "vercel-labs/skills",
+  "revision": "71e158fd4abf3aa2f1c9d51d06e83d74a1cfa862",
+  "path": "skills/find-skills/SKILL.md",
+  "skill": "find-skills",
+  "category": "automation",
+  "origin": "official",
+  "added": "2026-12-04",
+  "license": {
+    "name": "MIT",
+    "path": "LICENSE"
+  },
+  "install": "repo",
+  "agents": {
+    "installer_targets": [
+      "claude-code",
+      "codex",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "github-copilot",
+      "cursor",
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  },
+  "publisher_path": "README.md"
+}

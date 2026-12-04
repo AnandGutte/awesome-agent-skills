@@ -1,0 +1,36 @@
+{
+  "title": "Stitch Enhance Prompt",
+  "description": "Turn a rough interface brief into a detailed prompt for Stitch.",
+  "author": "Google Labs Stitch team",
+  "repo": "google-labs-code/stitch-skills",
+  "revision": "15545974e710467808243266def9f8e6184a3678",
+  "path": "plugins/stitch-utilities/skills/enhance-prompt/SKILL.md",
+  "skill": "enhance-prompt",
+  "category": "design",
+  "origin": "official",
+  "added": "2026-12-04",
+  "license": {
+    "name": "Apache-2.0",
+    "path": "LICENSE"
+  },
+  "install": "repo",
+  "agents": {
+    "installer_targets": [
+      "claude-code",
+      "codex",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "github-copilot",
+      "cursor",
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-04"
+  },
+  "publisher_path": "README.md",
+  "note": "Stitch service access and tool setup may be required for the documented workflow."
+}

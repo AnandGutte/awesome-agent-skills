@@ -1,0 +1,70 @@
+name: Submit a skill
+description: Suggest a public Agent Skill for the directory.
+title: "[Skill] "
+labels: [skill-submission]
+body:
+  - type: markdown
+    attributes:
+      value: Individuals and organizations are welcome. Submissions are free. One skill per issue helps maintainers review it quickly.
+  - type: input
+    id: source
+    attributes:
+      label: SKILL.md permalink
+      description: Link to the original public file, ideally pinned to a commit.
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: Author or organization
+      description: Name the original publisher and mention if you maintain it.
+    validations:
+      required: true
+  - type: textarea
+    id: purpose
+    attributes:
+      label: What does the skill help someone do?
+      description: A sentence or two in your own words is enough. Add a specific example if helpful.
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Suggested category
+      options:
+        - Software engineering
+        - AI and automation
+        - Writing and storytelling
+        - Video and animation
+        - Audio and voice generation
+        - Research and data analysis
+        - Cybersecurity
+        - UI/UX and design
+        - Productivity
+        - Testing and QA
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: License and evidence
+      description: Provide the license link, or say that you could not find published terms.
+    validations:
+      required: true
+  - type: textarea
+    id: install
+    attributes:
+      label: Installation and agent evidence
+      description: Link to upstream instructions, supported agents, and any test evidence. Mention keys, service costs, and unusual permissions where relevant.
+  - type: input
+    id: benchmark
+    attributes:
+      label: Optional benchmark link
+      description: Link to methods and results, if available.
+  - type: checkboxes
+    id: acknowledgments
+    attributes:
+      label: Before submitting
+      options:
+        - label: I checked for an existing listing or open submission and omitted credentials and private information.
+          required: true

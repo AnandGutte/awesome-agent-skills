@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private security report
+    url: https://github.com/AnandGutte/awesome-agent-skills/security/advisories/new
+    about: Use this for vulnerabilities and sensitive security concerns.
+  - name: Report abusive behavior privately
+    url: https://support.github.com/contact/report-abuse
+    about: Use GitHub’s private abuse reporting for harassment or harmful behavior.
