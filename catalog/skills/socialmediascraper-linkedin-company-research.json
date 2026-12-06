@@ -1,0 +1,29 @@
+{
+  "title": "SocialMediaScraper: LinkedIn company research",
+  "description": "Build a source-linked company research brief from supported public LinkedIn information, distinguishing observations from missing evidence.",
+  "author": "SocialMediaScraper",
+  "repo": "aistudio12/socialmediascraper-skills",
+  "revision": "e42723077247538117c5dd5c92c65c65d85ba50a",
+  "path": "skills/linkedin-company-research/SKILL.md",
+  "skill": "linkedin-company-research",
+  "category": "data",
+  "origin": "community",
+  "added": "2026-12-06",
+  "license": {
+    "name": "MIT",
+    "path": "LICENSE"
+  },
+  "install": "upstream",
+  "install_path": "README.md",
+  "agents": {
+    "documented": [
+      "claude-code",
+      "codex"
+    ]
+  },
+  "agents_path": "skills/linkedin-company-research/SKILL.md",
+  "verification": {
+    "status": "community-submitted"
+  },
+  "note": "Free MIT instructions; live data requires customer OAuth/API key and prepaid API balance. Page costs and supported operations must be checked before execution. Workspace files, optional shell commands and socialmediascraper.org network access are declared. Installation/file integrity was checked; no conversation, hosted OAuth or paid data test is claimed."
+}
