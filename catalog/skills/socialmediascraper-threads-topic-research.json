@@ -1,9 +1,9 @@
 {
-  "title": "SocialMediaScraper: Threads topic research",
+  "title": "Map a topic using public Threads evidence",
   "description": "Review supported public Threads material for a bounded topic research question with dated source links and coverage limitations.",
   "author": "SocialMediaScraper",
   "repo": "aistudio12/socialmediascraper-skills",
-  "revision": "e42723077247538117c5dd5c92c65c65d85ba50a",
+  "revision": "4f8fc84883d18a01c392bd0a96f36b00d7d9981f",
   "path": "skills/threads-topic-research/SKILL.md",
   "skill": "threads-topic-research",
   "category": "data",
@@ -14,16 +14,10 @@
     "path": "LICENSE"
   },
   "install": "upstream",
-  "install_path": "README.md",
-  "agents": {
-    "documented": [
-      "claude-code",
-      "codex"
-    ]
-  },
-  "agents_path": "skills/threads-topic-research/SKILL.md",
+  "install_path": "docs/integration-guide.md",
+  "agents": {},
   "verification": {
     "status": "community-submitted"
   },
-  "note": "Free MIT instructions; live data requires customer OAuth/API key and prepaid API balance. Page costs and supported operations must be checked before execution. Workspace files, optional shell commands and socialmediascraper.org network access are declared. Installation/file integrity was checked; no conversation, hosted OAuth or paid data test is claimed."
+  "note": "Free MIT instructions; live retrieval sends inputs to the vendor and requires explicit customer authorization, OAuth/API key and prepaid balance. Operations and additional pages may cost separately. Workspace/shell/network permission metadata is advisory where not enforced. Planning supplied exports needs no vendor request. No client task, hosted OAuth or paid-data validation is claimed."
 }
