@@ -1,0 +1,23 @@
+{
+  "title": "Research Pinterest board and pin themes",
+  "description": "Review supported public Pinterest boards and pins for visual themes and content patterns with dated source references.",
+  "author": "SocialMediaScraper",
+  "repo": "aistudio12/socialmediascraper-skills",
+  "revision": "4f8fc84883d18a01c392bd0a96f36b00d7d9981f",
+  "path": "skills/pinterest-board-research/SKILL.md",
+  "skill": "pinterest-board-research",
+  "category": "data",
+  "origin": "community",
+  "added": "2026-12-06",
+  "license": {
+    "name": "MIT",
+    "path": "LICENSE"
+  },
+  "install": "upstream",
+  "install_path": "docs/integration-guide.md",
+  "agents": {},
+  "verification": {
+    "status": "community-submitted"
+  },
+  "note": "Free MIT instructions; live retrieval sends inputs to the vendor and requires explicit customer authorization, OAuth/API key and prepaid balance. Operations and additional pages may cost separately. Workspace/shell/network permission metadata is advisory where not enforced. Planning supplied exports needs no vendor request. No client task, hosted OAuth or paid-data validation is claimed."
+}
