@@ -4,7 +4,7 @@
 
 **[Submit Your Skill](https://github.com/AnandGutte/awesome-agent-skills/issues/new?template=submit-skill.yml)** · [Browse the directory](https://anandgutte.github.io/awesome-agent-skills/) · [Contributing](CONTRIBUTING.md)
 
-A community-curated directory of **149 Agent Skills** for Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, GitHub Copilot, Cursor, and more.
+A community-curated directory of **152 Agent Skills** for Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, GitHub Copilot, Cursor, and more.
 
 Find actual `SKILL.md` packages by task and check upstream ownership, licensing, install options, and review evidence before use. The directory is independent of the listed publishers. Submissions are free for individuals and organizations.
 
@@ -42,10 +42,10 @@ Ordered by individual skills.sh installs in the committed snapshot. See each pag
 - [Writing and storytelling](#writing-and-storytelling) (12)
 - [Video and animation](#video-and-animation) (15)
 - [Audio and voice generation](#audio-and-voice-generation) (12)
-- [Research and data analysis](#research-and-data-analysis) (15)
+- [Research and data analysis](#research-and-data-analysis) (17)
 - [Cybersecurity](#cybersecurity) (13)
 - [UI/UX and design](#uiux-and-design) (22)
-- [Productivity](#productivity) (14)
+- [Productivity](#productivity) (15)
 - [Testing and QA](#testing-and-qa) (16)
 
 Skill pages include install commands, agent evidence, and caveats. Legacy sources and maintainer-authored listings are marked below. Inspect upstream code and documents before use. Read the [security policy](SECURITY.md) and [catalog methodology](docs/METHODOLOGY.md).
@@ -149,6 +149,7 @@ Skill pages include install commands, agent evidence, and caveats. Legacy source
 | Skill | What it does | Publisher / author | License | Review |
 | --- | --- | --- | --- | --- |
 | [A/B Test Analysis](https://anandgutte.github.io/awesome-agent-skills/skills/ab-test-analysis/) · [source](https://github.com/phuryn/pm-skills) | Review experiment outcomes, quantify uncertainty, and turn the results into a product recommendation. | Pawel Huryn | [MIT](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/LICENSE) | Metadata verified |
+| [Akii SEO Audit](https://anandgutte.github.io/awesome-agent-skills/skills/akii-seo-audit/) · [source](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) | Audit website crawlability, indexing, rendering, structured data, performance, and AI search readiness, with findings and suggested fixes. | Akii Technologies, Ltd. | [MIT](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/1b58d4f1cd9795460d896c2e57666dd4bbf2a5e8/LICENSE) | Community submitted |
 | [Codex Jupyter Notebooks](https://anandgutte.github.io/awesome-agent-skills/skills/jupyter-notebooks/) · [source](https://github.com/openai/plugins) | Build or revise Jupyter notebooks for data analysis with repeatable execution. | OpenAI | [No license found](https://github.com/openai/plugins/blob/981b02c0c44058b595f3b4180002c3ae3c806d40/README.md) | Metadata verified |
 | [Cohort Analysis](https://anandgutte.github.io/awesome-agent-skills/skills/cohort-analysis/) · [source](https://github.com/phuryn/pm-skills) | Compare behavior across cohorts using retention, engagement, or other lifecycle measures. | Pawel Huryn | [MIT](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/LICENSE) | Metadata verified |
 | [Context7 CLI](https://anandgutte.github.io/awesome-agent-skills/skills/context7-cli/) · [source](https://github.com/upstash/context7) | Use the Context7 command-line workflow to locate library documentation and retrieve relevant examples. | Upstash | [MIT](https://github.com/upstash/context7/blob/864b5aaa70c18658aa052de12e7d19ef9ba49cc4/LICENSE) | Metadata verified |
@@ -163,6 +164,7 @@ Skill pages include install commands, agent evidence, and caveats. Legacy source
 | [Survey Design](https://anandgutte.github.io/awesome-agent-skills/skills/survey-design/) · [source](https://github.com/phuryn/pm-skills) | Draft a research survey with focused questions, clear response options, and manageable bias. | Pawel Huryn | [MIT](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/LICENSE) | Metadata verified |
 | [Tavily Research](https://anandgutte.github.io/awesome-agent-skills/skills/tavily-research/) · [source](https://github.com/tavily-ai/skills) | Use Tavily’s research workflow to gather sources and produce a structured synthesis. | Tavily | [MIT](https://github.com/tavily-ai/skills/blob/7805c202e844e1542d54a2458dbcec8e08245eef/LICENSE) | Metadata verified |
 | [Tavily Search](https://anandgutte.github.io/awesome-agent-skills/skills/tavily-search/) · [source](https://github.com/tavily-ai/skills) | Find relevant web sources through Tavily and adjust query scope for the research question. | Tavily | [MIT](https://github.com/tavily-ai/skills/blob/7805c202e844e1542d54a2458dbcec8e08245eef/LICENSE) | Metadata verified |
+| [TronixRent Quotes](https://anandgutte.github.io/awesome-agent-skills/skills/tronixrent-quotes/) · [source](https://github.com/info14fourteen-creator/tronixrent-quotes) | Compare read-only TRON Energy and Bandwidth snapshots by matching package quantities, validating availability, and preserving integer SUN precision. | TronixRent | [No license found](https://github.com/info14fourteen-creator/tronixrent-quotes/blob/64ec52838d85a8d7c8de5d98f9af9d06166d81b4/README.md) | Community submitted |
 
 ### Cybersecurity
 
@@ -216,6 +218,7 @@ Skill pages include install commands, agent evidence, and caveats. Legacy source
 | [Address GitHub Review Comments](https://anandgutte.github.io/awesome-agent-skills/skills/gh-address-comments/) · [source](https://github.com/openai/skills) | Gather pull request feedback with GitHub CLI and work through the comments selected by the user. | OpenAI | [Apache-2.0](https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/gh-address-comments/LICENSE.txt) | Metadata verified · legacy source |
 | [Baoyu Compress Image](https://anandgutte.github.io/awesome-agent-skills/skills/baoyu-compress-image/) · [source](https://github.com/JimLiu/baoyu-skills) | Compress image files for publishing with a workflow for output formats and quality. | Jim Liu (Baoyu) | [MIT](https://github.com/JimLiu/baoyu-skills/blob/bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c/LICENSE) | Metadata verified |
 | [Create a PRD](https://anandgutte.github.io/awesome-agent-skills/skills/create-prd/) · [source](https://github.com/phuryn/pm-skills) | Turn a product idea and its constraints into a requirements document with measurable outcomes. | Pawel Huryn | [MIT](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/LICENSE) | Metadata verified |
+| [FairValid Email Verification](https://anandgutte.github.io/awesome-agent-skills/skills/fairvalid-email-verification/) · [source](https://github.com/moonlitnayeem/fairvalid-ai) | Verify user-provided email addresses, inspect verification jobs, explain observed results, and check workspace credits through FairValid. | FairValid | [MIT](https://github.com/moonlitnayeem/fairvalid-ai/blob/40cac2883dc74f50f7bc8562b380782c4c6a4379/LICENSE) | Community submitted |
 | [Grill Me](https://anandgutte.github.io/awesome-agent-skills/skills/grill-me/) · [source](https://github.com/mattpocock/skills) | Interrogate a proposed plan through focused questions until assumptions and unresolved decisions are clear. | Matt Pocock | [MIT](https://github.com/mattpocock/skills/blob/72188b29f453b07d5759c56e303e1542cb1cea92/LICENSE) | Metadata verified |
 | [Grill with Docs](https://anandgutte.github.io/awesome-agent-skills/skills/grill-with-docs/) · [source](https://github.com/mattpocock/skills) | Probe a design proposal using the project’s written domain terms and architectural decisions. | Matt Pocock | [MIT](https://github.com/mattpocock/skills/blob/72188b29f453b07d5759c56e303e1542cb1cea92/LICENSE) | Metadata verified |
 | [Handoff](https://anandgutte.github.io/awesome-agent-skills/skills/handoff/) · [source](https://github.com/mattpocock/skills) | Write a durable summary of current work for another agent to pick up. | Matt Pocock | [MIT](https://github.com/mattpocock/skills/blob/72188b29f453b07d5759c56e303e1542cb1cea92/LICENSE) | Metadata verified |

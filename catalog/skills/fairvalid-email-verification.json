@@ -1,0 +1,29 @@
+{
+  "title": "FairValid Email Verification",
+  "description": "Verify user-provided email addresses, inspect verification jobs, explain observed results, and check workspace credits through FairValid.",
+  "author": "FairValid",
+  "repo": "moonlitnayeem/fairvalid-ai",
+  "revision": "40cac2883dc74f50f7bc8562b380782c4c6a4379",
+  "path": "skills/email-verification/SKILL.md",
+  "skill": "email-verification",
+  "category": "productivity",
+  "license": {
+    "name": "MIT",
+    "path": "LICENSE"
+  },
+  "install": "upstream",
+  "install_path": "README.md",
+  "agents": {
+    "documented": [
+      "claude-code",
+      "codex"
+    ]
+  },
+  "agents_path": "README.md",
+  "note": "Requires an authenticated FairValid MCP workspace. Authorized email addresses are sent to its proprietary hosted service; live verification can consume credits. The MIT license covers the integration package, not the backend. No runtime installation test was performed.",
+  "origin": "community",
+  "added": "2026-12-17",
+  "verification": {
+    "status": "community-submitted"
+  }
+}

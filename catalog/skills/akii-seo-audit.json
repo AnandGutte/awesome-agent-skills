@@ -1,0 +1,28 @@
+{
+  "title": "Akii SEO Audit",
+  "description": "Audit website crawlability, indexing, rendering, structured data, performance, and AI search readiness, with findings and suggested fixes.",
+  "author": "Akii Technologies, Ltd.",
+  "repo": "akii-technologies-ltd/akii-seo-ai-search-optimizer",
+  "revision": "1b58d4f1cd9795460d896c2e57666dd4bbf2a5e8",
+  "path": "skills/seo-audit/SKILL.md",
+  "skill": "seo-audit",
+  "category": "data",
+  "license": {
+    "name": "MIT",
+    "path": "LICENSE"
+  },
+  "install": "upstream",
+  "install_path": "README.md",
+  "agents": {
+    "documented": [
+      "claude-code"
+    ]
+  },
+  "agents_path": "README.md",
+  "note": "The full plugin includes a SessionEnd hook that checks GitHub releases and sends default-on telemetry to akii.com, including a stable hashed machine identifier, version, OS, and timestamp. Set AKII_PLUGIN_DISABLE_TELEMETRY=1 to opt out; see upstream PRIVACY.md. Optional integrations have separate access requirements. No runtime installation test was performed.",
+  "origin": "community",
+  "added": "2026-12-17",
+  "verification": {
+    "status": "community-submitted"
+  }
+}
