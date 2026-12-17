@@ -4,7 +4,7 @@
 
 **[Submit Your Skill](https://github.com/AnandGutte/awesome-agent-skills/issues/new?template=submit-skill.yml)** · [Browse the directory](https://anandgutte.github.io/awesome-agent-skills/) · [Contributing](CONTRIBUTING.md)
 
-A community-curated directory of **152 Agent Skills** for Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, GitHub Copilot, Cursor, and more.
+A community-curated directory of **153 Agent Skills** for Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, GitHub Copilot, Cursor, and more.
 
 Find actual `SKILL.md` packages by task and check upstream ownership, licensing, install options, and review evidence before use. The directory is independent of the listed publishers. Submissions are free for individuals and organizations.
 
@@ -42,7 +42,7 @@ Ordered by individual skills.sh installs in the committed snapshot. See each pag
 - [Writing and storytelling](#writing-and-storytelling) (12)
 - [Video and animation](#video-and-animation) (15)
 - [Audio and voice generation](#audio-and-voice-generation) (12)
-- [Research and data analysis](#research-and-data-analysis) (17)
+- [Research and data analysis](#research-and-data-analysis) (18)
 - [Cybersecurity](#cybersecurity) (13)
 - [UI/UX and design](#uiux-and-design) (22)
 - [Productivity](#productivity) (15)
@@ -158,6 +158,7 @@ Skill pages include install commands, agent evidence, and caveats. Legacy source
 | [Hugging Face Datasets](https://anandgutte.github.io/awesome-agent-skills/skills/huggingface-datasets/) · [source](https://github.com/huggingface/skills) | Build and maintain datasets on the Hugging Face Hub, including dataset cards and uploading workflows. | Hugging Face | [Apache-2.0](https://github.com/huggingface/skills/blob/b76dfd959d2b2efdd4ccd385df702a962b659cf2/LICENSE) | Metadata verified |
 | [Hugging Face Papers](https://anandgutte.github.io/awesome-agent-skills/skills/huggingface-papers/) · [source](https://github.com/huggingface/skills) | Find and organize research papers via the Hugging Face Hub. | Hugging Face | [Apache-2.0](https://github.com/huggingface/skills/blob/b76dfd959d2b2efdd4ccd385df702a962b659cf2/LICENSE) | Metadata verified |
 | [Hugging Face Trackio](https://anandgutte.github.io/awesome-agent-skills/skills/huggingface-trackio/) · [source](https://github.com/huggingface/skills) | Track training runs and visualize experiment metrics with Trackio. | Hugging Face | [Apache-2.0](https://github.com/huggingface/skills/blob/b76dfd959d2b2efdd4ccd385df702a962b659cf2/LICENSE) | Metadata verified |
+| [Lead Scorer Engagement Review](https://anandgutte.github.io/awesome-agent-skills/skills/lead-scorer-engagement-review/) · [source](https://github.com/nymphar-ai/lead-scorer-plugin) | Review collected LinkedIn, X, and Reddit posts, prioritize relevant conversations, and save reply drafts and review decisions for manual publishing. | NYMPHAR.AI | [Proprietary (UNLICENSED)](https://github.com/nymphar-ai/lead-scorer-plugin/blob/466f8005185bf2b3d2c2374ed349e2d2b78a9020/plugins/lead-scorer-outreach/.claude-plugin/plugin.json) | Community submitted |
 | [Notion Research Documentation](https://anandgutte.github.io/awesome-agent-skills/skills/notion-research-documentation/) · [source](https://github.com/openai/skills) | Synthesize material across Notion pages into reports that retain source attribution. | Notion Labs (OpenAI catalog) | [MIT](https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/notion-research-documentation/LICENSE.txt) | Metadata verified · legacy source |
 | [OpenAI Docs](https://anandgutte.github.io/awesome-agent-skills/skills/openai-docs/) · [source](https://github.com/openai/skills) | Use current official OpenAI documentation to answer product and API implementation questions. | OpenAI | [Apache-2.0](https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/openai-docs/LICENSE.txt) | Metadata verified · legacy source |
 | [PDF Processing](https://anandgutte.github.io/awesome-agent-skills/skills/pdf/) · [source](https://github.com/anthropics/skills) | Extract PDF text and tables, fill forms, and assemble or revise documents. | Anthropic | [Apache-2.0](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/pdf/LICENSE.txt) | Metadata verified |

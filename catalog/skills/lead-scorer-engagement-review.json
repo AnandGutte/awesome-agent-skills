@@ -1,0 +1,29 @@
+{
+  "title": "Lead Scorer Engagement Review",
+  "description": "Review collected LinkedIn, X, and Reddit posts, prioritize relevant conversations, and save reply drafts and review decisions for manual publishing.",
+  "author": "NYMPHAR.AI",
+  "repo": "nymphar-ai/lead-scorer-plugin",
+  "revision": "466f8005185bf2b3d2c2374ed349e2d2b78a9020",
+  "path": "plugins/lead-scorer-outreach/skills/linkedin-engagement-review/SKILL.md",
+  "skill": "linkedin-engagement-review",
+  "category": "data",
+  "origin": "community",
+  "added": "2026-12-17",
+  "license": {
+    "name": "Proprietary (UNLICENSED)",
+    "path": "plugins/lead-scorer-outreach/.claude-plugin/plugin.json"
+  },
+  "install": "upstream",
+  "install_path": "README.md",
+  "agents": {
+    "documented": [
+      "claude-code",
+      "codex"
+    ]
+  },
+  "agents_path": "README.md",
+  "verification": {
+    "status": "community-submitted"
+  },
+  "note": "Source-only proprietary listing; no redistribution rights implied. Requires authenticated Lead Scorer MCP access and collected posts. Reads CRM context and writes drafts, review decisions, and author records to the service. Publishing and new follows need user action or approval. Availability and costs depend on account and plan. No runtime installation test performed."
+}
