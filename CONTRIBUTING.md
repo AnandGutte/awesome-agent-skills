@@ -8,7 +8,7 @@ Anyone may submit a skill, including individual developers, maintainers, and org
 
 - A public, useful Agent Skill with a real `SKILL.md` and enough instructions or documentation to understand the task it helps accomplish. Provide a link to the original package, ideally pinned to a commit.
 - A clear author or publisher, a concise original description, and enough information to locate the skill and install it or follow the upstream setup instructions.
-- License evidence at the skill, package, or repository level. If no license is published, disclose that explicitly. A public installation guide and a traceable first-party source can qualify for a source-only listing. Custom terms are labeled and linked.
+- License evidence at the skill, package, or repository level. If no license is published, disclose that explicitly. A public installation guide and a traceable first-party source can qualify for a source-only listing. Custom terms are labeled and linked. Source-only listings that explicitly declare `UNLICENSED` use “Proprietary (UNLICENSED)” and link to that declaration; listing does not grant redistribution rights.
 - Documentation for any compatibility claim. Include agent versions, scope, prerequisites, service or API requirements, and links to reproducible evidence where available.
 - A useful scope and distinct upstream identity. Prefer the original package over mirrors or forks with superficial changes. A plugin or MCP repository can qualify through an actual packaged skill.
 - Safe purpose and disclosed side effects, including credentials, tool permissions, service charges, or scripts. Opaque downloads, undisclosed data transfers, malicious instructions, exploit workflows, and misleading claims are grounds for removal or rejection.
