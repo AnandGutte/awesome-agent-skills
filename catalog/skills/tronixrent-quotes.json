@@ -1,0 +1,23 @@
+{
+  "title": "TronixRent Quotes",
+  "description": "Compare read-only TRON Energy and Bandwidth snapshots by matching package quantities, validating availability, and preserving integer SUN precision.",
+  "author": "TronixRent",
+  "repo": "info14fourteen-creator/tronixrent-quotes",
+  "revision": "64ec52838d85a8d7c8de5d98f9af9d06166d81b4",
+  "path": "SKILL.md",
+  "skill": "tronixrent-quotes",
+  "category": "data",
+  "license": {
+    "name": "No license found",
+    "path": "README.md"
+  },
+  "install": "upstream",
+  "install_path": "README.md",
+  "agents": {},
+  "note": "Source-only listing: no published license found at the reviewed revision. The optional public quote feed needs no account, key, wallet, or payment. Maintained by a paid rental provider; compares its own quotes only. Orders, transfers, and wallet-specific fee estimates are out of scope. No runtime installation test was performed.",
+  "origin": "community",
+  "added": "2026-12-17",
+  "verification": {
+    "status": "community-submitted"
+  }
+}
