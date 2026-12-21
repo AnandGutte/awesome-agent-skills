@@ -4,7 +4,7 @@
 
 **[Submit Your Skill](https://github.com/AnandGutte/awesome-agent-skills/issues/new?template=submit-skill.yml)** · [Browse the directory](https://anandgutte.github.io/awesome-agent-skills/) · [Contributing](CONTRIBUTING.md)
 
-A community-curated directory of **153 Agent Skills** for Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, GitHub Copilot, Cursor, and more.
+A community-curated directory of **154 Agent Skills** for Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, GitHub Copilot, Cursor, and more.
 
 Find actual `SKILL.md` packages by task and check upstream ownership, licensing, install options, and review evidence before use. The directory is independent of the listed publishers. Submissions are free for individuals and organizations.
 
@@ -42,7 +42,7 @@ Ordered by individual skills.sh installs in the committed snapshot. See each pag
 - [Writing and storytelling](#writing-and-storytelling) (12)
 - [Video and animation](#video-and-animation) (15)
 - [Audio and voice generation](#audio-and-voice-generation) (12)
-- [Research and data analysis](#research-and-data-analysis) (18)
+- [Research and data analysis](#research-and-data-analysis) (19)
 - [Cybersecurity](#cybersecurity) (13)
 - [UI/UX and design](#uiux-and-design) (22)
 - [Productivity](#productivity) (15)
@@ -155,6 +155,7 @@ Skill pages include install commands, agent evidence, and caveats. Legacy source
 | [Context7 CLI](https://anandgutte.github.io/awesome-agent-skills/skills/context7-cli/) · [source](https://github.com/upstash/context7) | Use the Context7 command-line workflow to locate library documentation and retrieve relevant examples. | Upstash | [MIT](https://github.com/upstash/context7/blob/864b5aaa70c18658aa052de12e7d19ef9ba49cc4/LICENSE) | Metadata verified |
 | [Context7 Find Docs](https://anandgutte.github.io/awesome-agent-skills/skills/find-docs/) · [source](https://github.com/upstash/context7) | Look up framework or library documentation using Context7 as a source for version-aware examples. | Upstash | [MIT](https://github.com/upstash/context7/blob/864b5aaa70c18658aa052de12e7d19ef9ba49cc4/LICENSE) | Metadata verified |
 | [Excel Spreadsheets](https://anandgutte.github.io/awesome-agent-skills/skills/xlsx/) · [source](https://github.com/anthropics/skills) | Analyze and produce spreadsheets with formulas, formatting, and recalculation checks. | Anthropic | [Apache-2.0](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/xlsx/LICENSE.txt) | Metadata verified |
+| [Health Vietnam Medical Q&A](https://anandgutte.github.io/awesome-agent-skills/skills/health-vietnam-medical-qa/) · [source](https://github.com/healthvietnam/healthvietnam.com) | Educational health, medication, and preventive care reference across 8 live languages using curated guides and safety boundary checks. | Health Vietnam | [CC-BY-4.0](https://github.com/healthvietnam/healthvietnam.com/blob/7334e6a10983ccb5701b15a32908112174cdd4f5/LICENSE) | Community submitted |
 | [Hugging Face Datasets](https://anandgutte.github.io/awesome-agent-skills/skills/huggingface-datasets/) · [source](https://github.com/huggingface/skills) | Build and maintain datasets on the Hugging Face Hub, including dataset cards and uploading workflows. | Hugging Face | [Apache-2.0](https://github.com/huggingface/skills/blob/b76dfd959d2b2efdd4ccd385df702a962b659cf2/LICENSE) | Metadata verified |
 | [Hugging Face Papers](https://anandgutte.github.io/awesome-agent-skills/skills/huggingface-papers/) · [source](https://github.com/huggingface/skills) | Find and organize research papers via the Hugging Face Hub. | Hugging Face | [Apache-2.0](https://github.com/huggingface/skills/blob/b76dfd959d2b2efdd4ccd385df702a962b659cf2/LICENSE) | Metadata verified |
 | [Hugging Face Trackio](https://anandgutte.github.io/awesome-agent-skills/skills/huggingface-trackio/) · [source](https://github.com/huggingface/skills) | Track training runs and visualize experiment metrics with Trackio. | Hugging Face | [Apache-2.0](https://github.com/huggingface/skills/blob/b76dfd959d2b2efdd4ccd385df702a962b659cf2/LICENSE) | Metadata verified |
