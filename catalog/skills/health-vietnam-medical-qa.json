@@ -1,0 +1,35 @@
+{
+  "title": "Health Vietnam Medical Q&A",
+  "description": "Educational health, medication, and preventive care reference across 8 live languages using curated guides and safety boundary checks.",
+  "author": "Health Vietnam",
+  "repo": "healthvietnam/healthvietnam.com",
+  "revision": "7334e6a10983ccb5701b15a32908112174cdd4f5",
+  "path": "skills/medical-qa-research/SKILL.md",
+  "skill": "medical-qa-research",
+  "category": "data",
+  "origin": "community",
+  "added": "2026-12-17",
+  "note": "Requires the public Health Vietnam remote MCP service at https://healthvietnam.com/mcp; medical search queries are sent to healthvietnam.com. No API key is required. Educational reference only.",
+  "license": {
+    "name": "CC-BY-4.0",
+    "path": "LICENSE"
+  },
+  "install": "repo",
+  "install_path": "skills/README.md",
+  "agents": {
+    "installer_targets": [
+      "claude-code",
+      "codex",
+      "antigravity",
+      "gemini-cli",
+      "opencode",
+      "github-copilot",
+      "cursor",
+      "cline",
+      "windsurf"
+    ]
+  },
+  "verification": {
+    "status": "community-submitted"
+  }
+}
