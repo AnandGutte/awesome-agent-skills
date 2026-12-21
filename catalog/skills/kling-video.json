@@ -1,0 +1,23 @@
+{
+  "title": "Kling Video via Ace Data Cloud",
+  "description": "Choose a text, image or storyboard workflow for a video shot, prepare reference inputs, and retrieve the submitted job by task ID.",
+  "author": "Ace Data Cloud",
+  "repo": "AceDataCloud/Skills",
+  "revision": "e7c79bfe129fbef0b78e416d93fb372ffb8811ca",
+  "path": "skills/kling-video/SKILL.md",
+  "skill": "kling-video",
+  "category": "video",
+  "origin": "community",
+  "added": "2026-12-21",
+  "license": {
+    "name": "Apache-2.0",
+    "path": "LICENSE"
+  },
+  "install": "folder",
+  "install_path": "README.md",
+  "agents": {},
+  "verification": {
+    "status": "community-submitted"
+  },
+  "note": "Requires an Ace Data Cloud account, network access and an API key. Generation is metered. Prompts and selected source media are processed remotely. Confirm rights and cost before submitting."
+}
