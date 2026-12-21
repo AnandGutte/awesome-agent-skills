@@ -1,0 +1,23 @@
+{
+  "title": "Shuffle Social Calendar",
+  "description": "Review scheduled posts across selected connected social profiles, identify open days, and distinguish missing schedule data from confirmed gaps.",
+  "author": "Shuffle (DNFT, Inc.)",
+  "repo": "cherry-nft/shuffle-social-calendar",
+  "revision": "2ae61e6ce60f8e50717c902cab41d8dea73d66f2",
+  "path": "SKILL.md",
+  "skill": "shuffle-social-calendar",
+  "category": "productivity",
+  "origin": "community",
+  "added": "2026-12-21",
+  "license": {
+    "name": "MIT-0",
+    "path": "LICENSE"
+  },
+  "install": "repo",
+  "install_path": "README.md",
+  "agents": {},
+  "verification": {
+    "status": "community-submitted"
+  },
+  "note": "Requires an existing OAuth-authorized Shuffle MCP connection with accounts:read for live lookups, or user-supplied example dates. The connector can return multiple brands and unpublished captions/media links to the assistant. Read-only: no publishing, edits, or generation credits. Assistant model usage may be charged. No runtime installation test performed."
+}

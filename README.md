@@ -4,7 +4,7 @@
 
 **[Submit Your Skill](https://github.com/AnandGutte/awesome-agent-skills/issues/new?template=submit-skill.yml)** · [Browse the directory](https://anandgutte.github.io/awesome-agent-skills/) · [Contributing](CONTRIBUTING.md)
 
-A community-curated directory of **155 Agent Skills** for Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, GitHub Copilot, Cursor, and more.
+A community-curated directory of **156 Agent Skills** for Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, GitHub Copilot, Cursor, and more.
 
 Find actual `SKILL.md` packages by task and check upstream ownership, licensing, install options, and review evidence before use. The directory is independent of the listed publishers. Submissions are free for individuals and organizations.
 
@@ -45,7 +45,7 @@ Ordered by individual skills.sh installs in the committed snapshot. See each pag
 - [Research and data analysis](#research-and-data-analysis) (19)
 - [Cybersecurity](#cybersecurity) (13)
 - [UI/UX and design](#uiux-and-design) (22)
-- [Productivity](#productivity) (15)
+- [Productivity](#productivity) (16)
 - [Testing and QA](#testing-and-qa) (16)
 
 Skill pages include install commands, agent evidence, and caveats. Legacy sources and maintainer-authored listings are marked below. Inspect upstream code and documents before use. Read the [security policy](SECURITY.md) and [catalog methodology](docs/METHODOLOGY.md).
@@ -227,6 +227,7 @@ Skill pages include install commands, agent evidence, and caveats. Legacy source
 | [Handoff](https://anandgutte.github.io/awesome-agent-skills/skills/handoff/) · [source](https://github.com/mattpocock/skills) | Write a durable summary of current work for another agent to pick up. | Matt Pocock | [MIT](https://github.com/mattpocock/skills/blob/72188b29f453b07d5759c56e303e1542cb1cea92/LICENSE) | Metadata verified |
 | [Planning with Files](https://anandgutte.github.io/awesome-agent-skills/skills/planning-with-files/) · [source](https://github.com/OthmanAdi/planning-with-files) | Keep persistent plans, research findings, and progress notes for long-running agent tasks. | Othman Adi | [MIT](https://github.com/OthmanAdi/planning-with-files/blob/d2ad4277f0adc69f4b69444e53411e989ee4f997/LICENSE) | Metadata verified |
 | [PowerPoint Presentations](https://anandgutte.github.io/awesome-agent-skills/skills/pptx/) · [source](https://github.com/anthropics/skills) | Create, edit, and inspect presentation decks, including layouts and export checks. | Anthropic | [Apache-2.0](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/pptx/LICENSE.txt) | Metadata verified |
+| [Shuffle Social Calendar](https://anandgutte.github.io/awesome-agent-skills/skills/shuffle-social-calendar/) · [source](https://github.com/cherry-nft/shuffle-social-calendar) | Review scheduled posts across selected connected social profiles, identify open days, and distinguish missing schedule data from confirmed gaps. | Shuffle (DNFT, Inc.) | [MIT-0](https://github.com/cherry-nft/shuffle-social-calendar/blob/2ae61e6ce60f8e50717c902cab41d8dea73d66f2/LICENSE) | Community submitted |
 | [Spec-driven Development](https://anandgutte.github.io/awesome-agent-skills/skills/spec-driven-development/) · [source](https://github.com/addyosmani/agent-skills) | Write a concrete implementation specification with constraints and acceptance criteria. | Addy Osmani | [MIT](https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/LICENSE) | Metadata verified |
 | [Summarize a Meeting](https://anandgutte.github.io/awesome-agent-skills/skills/summarize-meeting/) · [source](https://github.com/phuryn/pm-skills) | Turn meeting notes or a transcript into decisions, owners, and follow-up actions. | Pawel Huryn | [MIT](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/LICENSE) | Metadata verified |
 | [Superpowers Brainstorming](https://anandgutte.github.io/awesome-agent-skills/skills/brainstorming/) · [source](https://github.com/obra/superpowers) | Turn an initial request into an agreed design by clarifying requirements and comparing approaches before implementation. | Jesse Vincent and Superpowers contributors | [MIT](https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/LICENSE) | Metadata verified |

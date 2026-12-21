@@ -14,7 +14,7 @@ REVISION = r'[a-f0-9]{40}'
 GITHUB = 'https://github.com/'
 SKILLS_SH = 'https://www.skills.sh/'
 STATUSES = {'community-submitted': 'Community submitted', 'metadata-verified': 'Metadata verified'}
-LICENSES = {'MIT', 'Apache-2.0', 'CC-BY-4.0', 'CC-BY-SA-4.0', 'BSD-2-Clause', 'BSD-3-Clause', 'ISC',
+LICENSES = {'MIT', 'MIT-0', 'Apache-2.0', 'CC-BY-4.0', 'CC-BY-SA-4.0', 'BSD-2-Clause', 'BSD-3-Clause', 'ISC',
             'MPL-2.0', 'GPL-3.0-only', 'GPL-3.0-or-later', 'AGPL-3.0-only', 'Unlicense', '0BSD',
             'Figma Developer Terms', 'Proprietary (UNLICENSED)', 'No license found'}
 
