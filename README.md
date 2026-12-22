@@ -4,7 +4,7 @@
 
 **[Submit Your Skill](https://github.com/AnandGutte/awesome-agent-skills/issues/new?template=submit-skill.yml)** · [Browse the directory](https://anandgutte.github.io/awesome-agent-skills/) · [Contributing](CONTRIBUTING.md)
 
-A community-curated directory of **156 Agent Skills** for Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, GitHub Copilot, Cursor, and more.
+A community-curated directory of **157 Agent Skills** for Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, GitHub Copilot, Cursor, and more.
 
 Find actual `SKILL.md` packages by task and check upstream ownership, licensing, install options, and review evidence before use. The directory is independent of the listed publishers. Submissions are free for individuals and organizations.
 
@@ -46,7 +46,7 @@ Ordered by individual skills.sh installs in the committed snapshot. See each pag
 - [Cybersecurity](#cybersecurity) (13)
 - [UI/UX and design](#uiux-and-design) (22)
 - [Productivity](#productivity) (16)
-- [Testing and QA](#testing-and-qa) (16)
+- [Testing and QA](#testing-and-qa) (17)
 
 Skill pages include install commands, agent evidence, and caveats. Legacy sources and maintainer-authored listings are marked below. Inspect upstream code and documents before use. Read the [security policy](SECURITY.md) and [catalog methodology](docs/METHODOLOGY.md).
 
@@ -241,6 +241,7 @@ Skill pages include install commands, agent evidence, and caveats. Legacy source
 | --- | --- | --- | --- | --- |
 | [Agent Browser](https://anandgutte.github.io/awesome-agent-skills/skills/agent-browser/) · [source](https://github.com/vercel-labs/agent-browser) | Use Vercel’s browser CLI to inspect pages, navigate interfaces, and exercise web interactions from a terminal. | Vercel | [Apache-2.0](https://github.com/vercel-labs/agent-browser/blob/d4dff9dfdb2656785d3e3ede9ae89f28c06b8c7d/LICENSE) | Metadata verified |
 | [Code Review and Quality](https://anandgutte.github.io/awesome-agent-skills/skills/code-review-and-quality/) · [source](https://github.com/addyosmani/agent-skills) | Review a change for correctness, reliability, and maintainability using a repeatable process. | Addy Osmani | [MIT](https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/LICENSE) | Metadata verified |
+| [Code Review Checklist](https://anandgutte.github.io/awesome-agent-skills/skills/code-review-checklist/) · [source](https://github.com/alapha888/agent-skills-en) | Review diffs across correctness, security, readability, performance, and test coverage, with line-specific findings and must-fix versus advisory triage. | alapha888 | [MIT](https://github.com/alapha888/agent-skills-en/blob/dda468a18abaa725d5f5e0a3b23ea319b0526817/LICENSE) | Community submitted |
 | [Core Web Vitals](https://anandgutte.github.io/awesome-agent-skills/skills/core-web-vitals/) · [source](https://github.com/addyosmani/web-quality-skills) | Investigate field and lab signals for loading, interaction responsiveness, and visual stability. | Addy Osmani | [MIT](https://github.com/addyosmani/web-quality-skills/blob/afa8da942115f2961fdbfa80807ea0b232ff6c00/LICENSE) | Metadata verified |
 | [Diagnosing Bugs](https://anandgutte.github.io/awesome-agent-skills/skills/diagnosing-bugs/) · [source](https://github.com/mattpocock/skills) | Reproduce a defect, narrow the cause, and establish a regression test before fixing it. | Matt Pocock | [MIT](https://github.com/mattpocock/skills/blob/72188b29f453b07d5759c56e303e1542cb1cea92/LICENSE) | Metadata verified |
 | [Fix GitHub CI](https://anandgutte.github.io/awesome-agent-skills/skills/gh-fix-ci/) · [source](https://github.com/openai/skills) | Inspect failed pull request checks, summarize the relevant logs, and scope a repair before editing. | OpenAI | [Apache-2.0](https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/gh-fix-ci/LICENSE.txt) | Metadata verified · legacy source |

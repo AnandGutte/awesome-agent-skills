@@ -1,0 +1,23 @@
+{
+  "title": "Code Review Checklist",
+  "description": "Review diffs across correctness, security, readability, performance, and test coverage, with line-specific findings and must-fix versus advisory triage.",
+  "author": "alapha888",
+  "repo": "alapha888/agent-skills-en",
+  "revision": "dda468a18abaa725d5f5e0a3b23ea319b0526817",
+  "path": "skills/code-review-checklist/SKILL.md",
+  "skill": "code-review-checklist",
+  "category": "qa",
+  "origin": "community",
+  "added": "2026-12-22",
+  "license": {
+    "name": "MIT",
+    "path": "LICENSE"
+  },
+  "install": "repo",
+  "install_path": "README.md",
+  "agents": {},
+  "verification": {
+    "status": "community-submitted"
+  },
+  "note": "Instruction-only checklist with no bundled scripts or required external service. Opinionated review limits: approximately 400 changed lines, at most 10 comments, and blocking findings limited to correctness/security; test-coverage findings are advisory. Apply your own project review policy. No runtime installation test or independent benchmark claimed."
+}
