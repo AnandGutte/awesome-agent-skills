@@ -4,7 +4,7 @@
 
 **[Submit Your Skill](https://github.com/AnandGutte/awesome-agent-skills/issues/new?template=submit-skill.yml)** · [Browse the directory](https://anandgutte.github.io/awesome-agent-skills/) · [Contributing](CONTRIBUTING.md)
 
-A community-curated directory of **157 Agent Skills** for Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, GitHub Copilot, Cursor, and more.
+A community-curated directory of **158 Agent Skills** for Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, GitHub Copilot, Cursor, and more.
 
 Find actual `SKILL.md` packages by task and check upstream ownership, licensing, install options, and review evidence before use. The directory is independent of the listed publishers. Submissions are free for individuals and organizations.
 
@@ -25,7 +25,7 @@ Ordered by individual skills.sh installs in the committed snapshot. See each pag
 
 ## Official Skills
 
-[Browse 95 publisher-maintained skills](https://anandgutte.github.io/awesome-agent-skills/?view=official#catalog). The publisher label applies to the source of the skill.
+[Browse 96 publisher-maintained skills](https://anandgutte.github.io/awesome-agent-skills/?view=official#catalog). The publisher label applies to the source of the skill.
 
 ## Recently Added
 
@@ -40,7 +40,7 @@ Ordered by individual skills.sh installs in the committed snapshot. See each pag
 - [Software engineering](#software-engineering) (19)
 - [AI and automation](#ai-and-automation) (11)
 - [Writing and storytelling](#writing-and-storytelling) (12)
-- [Video and animation](#video-and-animation) (16)
+- [Video and animation](#video-and-animation) (17)
 - [Audio and voice generation](#audio-and-voice-generation) (12)
 - [Research and data analysis](#research-and-data-analysis) (19)
 - [Cybersecurity](#cybersecurity) (13)
@@ -117,6 +117,7 @@ Skill pages include install commands, agent evidence, and caveats. Legacy source
 | [HyperFrames Registry](https://anandgutte.github.io/awesome-agent-skills/skills/hyperframes-registry/) · [source](https://github.com/heygen-com/hyperframes) | Find and install reusable HyperFrames templates, compositions, and visual components. | HeyGen | [Apache-2.0](https://github.com/heygen-com/hyperframes/blob/9d60d97f81adcd3c0333123bf3654750ae6c8923/LICENSE) | Metadata verified |
 | [HyperFrames Slideshow](https://anandgutte.github.io/awesome-agent-skills/skills/slideshow/) · [source](https://github.com/heygen-com/hyperframes) | Turn ordered visuals into an animated slideshow composition with paced transitions. | HeyGen | [Apache-2.0](https://github.com/heygen-com/hyperframes/blob/9d60d97f81adcd3c0333123bf3654750ae6c8923/LICENSE) | Metadata verified |
 | [Kling Video via Ace Data Cloud](https://anandgutte.github.io/awesome-agent-skills/skills/kling-video/) · [source](https://github.com/AceDataCloud/Skills) | Choose a text, image or storyboard workflow for a video shot, prepare reference inputs, and retrieve the submitted job by task ID. | Ace Data Cloud | [Apache-2.0](https://github.com/AceDataCloud/Skills/blob/e7c79bfe129fbef0b78e416d93fb372ffb8811ca/LICENSE) | Community submitted |
+| [OrkasVideoStudio Composition Design Review](https://anandgutte.github.io/awesome-agent-skills/skills/orkasvideostudio-composition-design-review/) · [source](https://github.com/Orkas-AI/Orkas-VideoStudio) | Review sampled frames from an OrkasVideoStudio draft for layout, caption legibility, and visual consistency, then turn the findings into one actionable repair set. | Orkas-AI | [MIT](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/ec3a94242a30c31bf4eebc458ecbb68bb3848405/LICENSE) | Community submitted |
 | [Remotion Best Practices](https://anandgutte.github.io/awesome-agent-skills/skills/remotion-best-practices/) · [source](https://github.com/remotion-dev/skills) | Create React-based video compositions with guidance for timing, visual effects, captions, and rendering. | Remotion | [No license found](https://github.com/remotion-dev/skills/blob/10b5cd071dbddba63e0cf14f651a0dea529eae53/README.md) | Metadata verified |
 | [Remotion Captions](https://anandgutte.github.io/awesome-agent-skills/skills/remotion-captions/) · [source](https://github.com/remotion-dev/skills) | Import, transcribe, and display word-timed captions in Remotion compositions. | Remotion | [No license found](https://github.com/remotion-dev/skills/blob/10b5cd071dbddba63e0cf14f651a0dea529eae53/README.md) | Metadata verified |
 | [Remotion Create](https://anandgutte.github.io/awesome-agent-skills/skills/remotion-create/) · [source](https://github.com/remotion-dev/skills) | Bootstrap a Remotion project and establish its first editable video composition. | Remotion | [No license found](https://github.com/remotion-dev/skills/blob/10b5cd071dbddba63e0cf14f651a0dea529eae53/README.md) | Metadata verified |
