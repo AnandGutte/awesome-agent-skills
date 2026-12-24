@@ -1,0 +1,31 @@
+{
+  "title": "OrkasVideoStudio Composition Design Review",
+  "description": "Review sampled frames from an OrkasVideoStudio draft for layout, caption legibility, and visual consistency, then turn the findings into one actionable repair set.",
+  "author": "Orkas-AI",
+  "repo": "Orkas-AI/Orkas-VideoStudio",
+  "revision": "ec3a94242a30c31bf4eebc458ecbb68bb3848405",
+  "path": "packages/skills/composition-design-review/SKILL.md",
+  "skill": "composition-design-review",
+  "category": "video",
+  "origin": "official",
+  "publisher_path": "README.md",
+  "added": "2026-12-23",
+  "license": {
+    "name": "MIT",
+    "path": "LICENSE"
+  },
+  "install": "upstream",
+  "install_path": "README.md",
+  "agents_path": "README.md",
+  "agents": {
+    "documented": [
+      "claude-code",
+      "codex",
+      "cursor"
+    ]
+  },
+  "verification": {
+    "status": "community-submitted"
+  },
+  "note": "Use with the installed OrkasVideoStudio skill pack and its local composition checklist, timeline, and rendered snapshot index. The review itself does not send footage to a media generator. Optional generation elsewhere in VideoStudio requires configured providers and can cost extra."
+}
