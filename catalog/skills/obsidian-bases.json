@@ -1,0 +1,31 @@
+{
+  "title": "Obsidian Bases",
+  "description": "Build a reading tracker or project dashboard from note properties using filtered views and calculated fields in a .base file.",
+  "author": "Obsidian (Steph Ango)",
+  "repo": "obsidianmd/obsidian-skills",
+  "revision": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+  "path": "plugins/obsidian/skills/obsidian-bases/SKILL.md",
+  "skill": "obsidian-bases",
+  "category": "data",
+  "origin": "official",
+  "publisher_path": "plugins/obsidian/plugin.json",
+  "added": "2026-12-26",
+  "license": {
+    "name": "MIT",
+    "path": "plugins/obsidian/LICENSE"
+  },
+  "install": "upstream",
+  "install_path": "README.md",
+  "agents_path": "README.md",
+  "agents": {
+    "documented": [
+      "claude-code",
+      "codex"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-26"
+  },
+  "note": "Writes a local view definition. Enable Bases in Obsidian to inspect it. Map views also need coordinates and the Maps community plugin. The full plugin also includes separate sync and publishing tools."
+}

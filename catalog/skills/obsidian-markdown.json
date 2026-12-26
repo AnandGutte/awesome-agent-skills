@@ -1,0 +1,31 @@
+{
+  "title": "Obsidian Markdown",
+  "description": "Turn a draft into a vault note with searchable properties, links to specific sections and embedded excerpts from related notes.",
+  "author": "Obsidian (Steph Ango)",
+  "repo": "obsidianmd/obsidian-skills",
+  "revision": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+  "path": "plugins/obsidian/skills/obsidian-markdown/SKILL.md",
+  "skill": "obsidian-markdown",
+  "category": "writing",
+  "origin": "official",
+  "publisher_path": "plugins/obsidian/plugin.json",
+  "added": "2026-12-26",
+  "license": {
+    "name": "MIT",
+    "path": "plugins/obsidian/LICENSE"
+  },
+  "install": "upstream",
+  "install_path": "README.md",
+  "agents_path": "README.md",
+  "agents": {
+    "documented": [
+      "claude-code",
+      "codex"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-26"
+  },
+  "note": "Reads vault settings and edits local notes. Embedded material can reveal private content when a note is shared. The full plugin also includes separate sync and publishing tools."
+}

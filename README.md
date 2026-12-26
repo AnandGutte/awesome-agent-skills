@@ -4,7 +4,7 @@
 
 **[Submit Your Skill](https://github.com/AnandGutte/awesome-agent-skills/issues/new?template=submit-skill.yml)** · [Browse the directory](https://anandgutte.github.io/awesome-agent-skills/) · [Contributing](CONTRIBUTING.md)
 
-A community-curated directory of **158 Agent Skills** for Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, GitHub Copilot, Cursor, and more.
+A community-curated directory of **161 Agent Skills** for Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, GitHub Copilot, Cursor, and more.
 
 Find actual `SKILL.md` packages by task and check upstream ownership, licensing, install options, and review evidence before use. The directory is independent of the listed publishers. Submissions are free for individuals and organizations.
 
@@ -25,7 +25,7 @@ Ordered by individual skills.sh installs in the committed snapshot. See each pag
 
 ## Official Skills
 
-[Browse 96 publisher-maintained skills](https://anandgutte.github.io/awesome-agent-skills/?view=official#catalog). The publisher label applies to the source of the skill.
+[Browse 99 publisher-maintained skills](https://anandgutte.github.io/awesome-agent-skills/?view=official#catalog). The publisher label applies to the source of the skill.
 
 ## Recently Added
 
@@ -39,12 +39,12 @@ Ordered by individual skills.sh installs in the committed snapshot. See each pag
 
 - [Software engineering](#software-engineering) (19)
 - [AI and automation](#ai-and-automation) (11)
-- [Writing and storytelling](#writing-and-storytelling) (12)
+- [Writing and storytelling](#writing-and-storytelling) (13)
 - [Video and animation](#video-and-animation) (17)
 - [Audio and voice generation](#audio-and-voice-generation) (12)
-- [Research and data analysis](#research-and-data-analysis) (19)
+- [Research and data analysis](#research-and-data-analysis) (20)
 - [Cybersecurity](#cybersecurity) (13)
-- [UI/UX and design](#uiux-and-design) (22)
+- [UI/UX and design](#uiux-and-design) (23)
 - [Productivity](#productivity) (16)
 - [Testing and QA](#testing-and-qa) (17)
 
@@ -103,6 +103,7 @@ Skill pages include install commands, agent evidence, and caveats. Legacy source
 | [Humanizer](https://anandgutte.github.io/awesome-agent-skills/skills/humanizer/) · [source](https://github.com/blader/humanizer) | Edit generated prose for more natural phrasing by addressing repetition, inflated claims, and formulaic transitions. | blader (Siqi Chen) | [MIT](https://github.com/blader/humanizer/blob/a32f24407364c74c812b43c15926d638bee1e072/LICENSE) | Metadata verified |
 | [Internal Communications](https://anandgutte.github.io/awesome-agent-skills/skills/internal-comms/) · [source](https://github.com/anthropics/skills) | Draft team updates, incident reports, and other recurring workplace communications. | Anthropic | [Apache-2.0](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/internal-comms/LICENSE.txt) | Metadata verified |
 | [Natural Narration](https://anandgutte.github.io/awesome-agent-skills/skills/natural-narration/) · [source](https://github.com/AnandGutte/natural-narration) | Write and revise voiceover scripts for documentaries, explainers, and videos while preserving facts and improving spoken rhythm. | Anand Gutte | [CC-BY-4.0](https://github.com/AnandGutte/natural-narration/blob/14be31763ddf54830704054951133ac6ff560d56/skills/natural-narration/LICENSE) | Metadata verified · directory maintainer · installation tested · benchmark available |
+| [Obsidian Markdown](https://anandgutte.github.io/awesome-agent-skills/skills/obsidian-markdown/) · [source](https://github.com/obsidianmd/obsidian-skills) | Turn a draft into a vault note with searchable properties, links to specific sections and embedded excerpts from related notes. | Obsidian (Steph Ango) | [MIT](https://github.com/obsidianmd/obsidian-skills/blob/43d0e1faa2c671b07264cfd5e2406d6f5745eba5/plugins/obsidian/LICENSE) | Metadata verified |
 | [Product Release Notes](https://anandgutte.github.io/awesome-agent-skills/skills/release-notes/) · [source](https://github.com/phuryn/pm-skills) | Translate changes into concise release notes focused on the customer impact. | Pawel Huryn | [MIT](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/LICENSE) | Metadata verified |
 | [Sentry Blog Writing Guide](https://anandgutte.github.io/awesome-agent-skills/skills/blog-writing-guide/) · [source](https://github.com/getsentry/skills) | Plan and revise developer-facing blog posts using Sentry’s editorial guidance. | Sentry | [Apache-2.0](https://github.com/getsentry/skills/blob/a582c51ee29d0f35e6ac321340796f77d43da733/LICENSE) | Metadata verified |
 | [Vercel Writing Guidelines](https://anandgutte.github.io/awesome-agent-skills/skills/writing-guidelines/) · [source](https://github.com/vercel-labs/agent-skills) | Edit product and interface text according to the publisher’s writing guidance. | Vercel | [MIT](https://github.com/vercel-labs/agent-skills/blob/5a37a6329fbad3666c3207392a6a7c0110e92efb/README.md) | Metadata verified |
@@ -163,6 +164,7 @@ Skill pages include install commands, agent evidence, and caveats. Legacy source
 | [Hugging Face Trackio](https://anandgutte.github.io/awesome-agent-skills/skills/huggingface-trackio/) · [source](https://github.com/huggingface/skills) | Track training runs and visualize experiment metrics with Trackio. | Hugging Face | [Apache-2.0](https://github.com/huggingface/skills/blob/b76dfd959d2b2efdd4ccd385df702a962b659cf2/LICENSE) | Metadata verified |
 | [Lead Scorer Engagement Review](https://anandgutte.github.io/awesome-agent-skills/skills/lead-scorer-engagement-review/) · [source](https://github.com/nymphar-ai/lead-scorer-plugin) | Review collected LinkedIn, X, and Reddit posts, prioritize relevant conversations, and save reply drafts and review decisions for manual publishing. | NYMPHAR.AI | [Proprietary (UNLICENSED)](https://github.com/nymphar-ai/lead-scorer-plugin/blob/466f8005185bf2b3d2c2374ed349e2d2b78a9020/plugins/lead-scorer-outreach/.claude-plugin/plugin.json) | Community submitted |
 | [Notion Research Documentation](https://anandgutte.github.io/awesome-agent-skills/skills/notion-research-documentation/) · [source](https://github.com/openai/skills) | Synthesize material across Notion pages into reports that retain source attribution. | Notion Labs (OpenAI catalog) | [MIT](https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/notion-research-documentation/LICENSE.txt) | Metadata verified · legacy source |
+| [Obsidian Bases](https://anandgutte.github.io/awesome-agent-skills/skills/obsidian-bases/) · [source](https://github.com/obsidianmd/obsidian-skills) | Build a reading tracker or project dashboard from note properties using filtered views and calculated fields in a .base file. | Obsidian (Steph Ango) | [MIT](https://github.com/obsidianmd/obsidian-skills/blob/43d0e1faa2c671b07264cfd5e2406d6f5745eba5/plugins/obsidian/LICENSE) | Metadata verified |
 | [OpenAI Docs](https://anandgutte.github.io/awesome-agent-skills/skills/openai-docs/) · [source](https://github.com/openai/skills) | Use current official OpenAI documentation to answer product and API implementation questions. | OpenAI | [Apache-2.0](https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/openai-docs/LICENSE.txt) | Metadata verified · legacy source |
 | [PDF Processing](https://anandgutte.github.io/awesome-agent-skills/skills/pdf/) · [source](https://github.com/anthropics/skills) | Extract PDF text and tables, fill forms, and assemble or revise documents. | Anthropic | [Apache-2.0](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/pdf/LICENSE.txt) | Metadata verified |
 | [Survey Design](https://anandgutte.github.io/awesome-agent-skills/skills/survey-design/) · [source](https://github.com/phuryn/pm-skills) | Draft a research survey with focused questions, clear response options, and manageable bias. | Pawel Huryn | [MIT](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/LICENSE) | Metadata verified |
@@ -206,6 +208,7 @@ Skill pages include install commands, agent evidence, and caveats. Legacy source
 | [Figma Implement Design](https://anandgutte.github.io/awesome-agent-skills/skills/figma-implement-design/) · [source](https://github.com/openai/skills) | Translate Figma design references into implementation using design context, screenshots, and assets. | Figma (OpenAI catalog) | [Figma Developer Terms](https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma-implement-design/LICENSE.txt) | Metadata verified · legacy source |
 | [Frontend Design](https://anandgutte.github.io/awesome-agent-skills/skills/frontend-design/) · [source](https://github.com/anthropics/skills) | Build distinctive, production-oriented web interfaces with deliberate typography, layout, color, and motion. | Anthropic | [Apache-2.0](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/frontend-design/LICENSE.txt) | Metadata verified |
 | [Impeccable](https://anandgutte.github.io/awesome-agent-skills/skills/impeccable/) · [source](https://github.com/pbakaus/impeccable) | Design and refine interfaces with practical guidance on typography, contrast, spacing, and interaction. | Paul Bakaus | [Apache-2.0](https://github.com/pbakaus/impeccable/blob/c709980c8075c30e8b70c964dc52f85d98ba9198/LICENSE) | Metadata verified |
+| [JSON Canvas](https://anandgutte.github.io/awesome-agent-skills/skills/json-canvas/) · [source](https://github.com/obsidianmd/obsidian-skills) | Map notes and files into a .canvas diagram with grouped nodes, labeled connections and checks for broken references. | Obsidian (Steph Ango) | [MIT](https://github.com/obsidianmd/obsidian-skills/blob/43d0e1faa2c671b07264cfd5e2406d6f5745eba5/plugins/obsidian/LICENSE) | Metadata verified |
 | [Stitch DESIGN.md](https://anandgutte.github.io/awesome-agent-skills/skills/design-md/) · [source](https://github.com/google-labs-code/stitch-skills) | Record design rules in a DESIGN.md file so new screens use a consistent visual system. | Google Labs Stitch team | [Apache-2.0](https://github.com/google-labs-code/stitch-skills/blob/15545974e710467808243266def9f8e6184a3678/LICENSE) | Metadata verified |
 | [Stitch Enhance Prompt](https://anandgutte.github.io/awesome-agent-skills/skills/enhance-prompt/) · [source](https://github.com/google-labs-code/stitch-skills) | Turn a rough interface brief into a detailed prompt for Stitch. | Google Labs Stitch team | [Apache-2.0](https://github.com/google-labs-code/stitch-skills/blob/15545974e710467808243266def9f8e6184a3678/LICENSE) | Metadata verified |
 | [Stitch Loop](https://anandgutte.github.io/awesome-agent-skills/skills/stitch-loop/) · [source](https://github.com/google-labs-code/stitch-skills) | Iterate on a site through successive Stitch design generation and implementation steps. | Google Labs Stitch team | [Apache-2.0](https://github.com/google-labs-code/stitch-skills/blob/15545974e710467808243266def9f8e6184a3678/LICENSE) | Metadata verified |
