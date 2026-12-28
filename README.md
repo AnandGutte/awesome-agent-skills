@@ -4,7 +4,7 @@
 
 **[Submit Your Skill](https://github.com/AnandGutte/awesome-agent-skills/issues/new?template=submit-skill.yml)** · [Browse the directory](https://anandgutte.github.io/awesome-agent-skills/) · [Contributing](CONTRIBUTING.md)
 
-A community-curated directory of **164 Agent Skills** for Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, GitHub Copilot, Cursor, and more.
+A community-curated directory of **165 Agent Skills** for Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, GitHub Copilot, Cursor, and more.
 
 Find actual `SKILL.md` packages by task and check upstream ownership, licensing, install options, and review evidence before use. The directory is independent of the listed publishers. Submissions are free for individuals and organizations.
 
@@ -45,7 +45,7 @@ Ordered by individual skills.sh installs in the committed snapshot. See each pag
 - [Research and data analysis](#research-and-data-analysis) (20)
 - [Cybersecurity](#cybersecurity) (13)
 - [UI/UX and design](#uiux-and-design) (23)
-- [Productivity](#productivity) (16)
+- [Productivity](#productivity) (17)
 - [Testing and QA](#testing-and-qa) (18)
 
 Skill pages include install commands, agent evidence, and caveats. Legacy sources and maintainer-authored listings are marked below. Inspect upstream code and documents before use. Read the [security policy](SECURITY.md) and [catalog methodology](docs/METHODOLOGY.md).
@@ -228,6 +228,7 @@ Skill pages include install commands, agent evidence, and caveats. Legacy source
 | [Baoyu Compress Image](https://anandgutte.github.io/awesome-agent-skills/skills/baoyu-compress-image/) · [source](https://github.com/JimLiu/baoyu-skills) | Compress image files for publishing with a workflow for output formats and quality. | Jim Liu (Baoyu) | [MIT](https://github.com/JimLiu/baoyu-skills/blob/bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c/LICENSE) | Metadata verified |
 | [Create a PRD](https://anandgutte.github.io/awesome-agent-skills/skills/create-prd/) · [source](https://github.com/phuryn/pm-skills) | Turn a product idea and its constraints into a requirements document with measurable outcomes. | Pawel Huryn | [MIT](https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/LICENSE) | Metadata verified |
 | [FairValid Email Verification](https://anandgutte.github.io/awesome-agent-skills/skills/fairvalid-email-verification/) · [source](https://github.com/moonlitnayeem/fairvalid-ai) | Verify user-provided email addresses, inspect verification jobs, explain observed results, and check workspace credits through FairValid. | FairValid | [MIT](https://github.com/moonlitnayeem/fairvalid-ai/blob/40cac2883dc74f50f7bc8562b380782c4c6a4379/LICENSE) | Community submitted |
+| [Grades.com Review Management](https://anandgutte.github.io/awesome-agent-skills/skills/grades-review-management/) · [source](https://github.com/smart-sites/grades-reviews-mcp) | Find reviews that still need a reply, draft replies for the owner to approve, build review reports and send review requests through the Grades.com Reviews MCP server. | Grades.com | [Apache-2.0](https://github.com/smart-sites/grades-reviews-mcp/blob/21dc1054e7156cc91c122395527f921363933d2b/LICENSE) | Community submitted |
 | [Grill Me](https://anandgutte.github.io/awesome-agent-skills/skills/grill-me/) · [source](https://github.com/mattpocock/skills) | Interrogate a proposed plan through focused questions until assumptions and unresolved decisions are clear. | Matt Pocock | [MIT](https://github.com/mattpocock/skills/blob/72188b29f453b07d5759c56e303e1542cb1cea92/LICENSE) | Metadata verified |
 | [Grill with Docs](https://anandgutte.github.io/awesome-agent-skills/skills/grill-with-docs/) · [source](https://github.com/mattpocock/skills) | Probe a design proposal using the project’s written domain terms and architectural decisions. | Matt Pocock | [MIT](https://github.com/mattpocock/skills/blob/72188b29f453b07d5759c56e303e1542cb1cea92/LICENSE) | Metadata verified |
 | [Handoff](https://anandgutte.github.io/awesome-agent-skills/skills/handoff/) · [source](https://github.com/mattpocock/skills) | Write a durable summary of current work for another agent to pick up. | Matt Pocock | [MIT](https://github.com/mattpocock/skills/blob/72188b29f453b07d5759c56e303e1542cb1cea92/LICENSE) | Metadata verified |
