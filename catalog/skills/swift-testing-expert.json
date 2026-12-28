@@ -1,0 +1,29 @@
+{
+  "title": "Swift Testing Expert",
+  "description": "Trace flaky tests to shared state and migrate suitable XCTest cases to parameterized Swift Testing suites.",
+  "author": "Antoine van der Lee",
+  "repo": "AvdLee/Swift-Testing-Agent-Skill",
+  "revision": "798e9b1a2bcac164d4f0c781908199e754f0bab6",
+  "path": "swift-testing-expert/SKILL.md",
+  "skill": "swift-testing-expert",
+  "category": "qa",
+  "origin": "community",
+  "added": "2026-12-28",
+  "license": {
+    "name": "MIT",
+    "path": "LICENSE"
+  },
+  "install": "repo",
+  "agents_path": "README.md",
+  "agents": {
+    "documented": [
+      "claude-code",
+      "codex"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-28"
+  },
+  "note": "Needs test source and toolchain details. Running a project’s tests may touch files, databases or network services."
+}
