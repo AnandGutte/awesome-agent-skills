@@ -4,7 +4,7 @@
 
 **[Submit Your Skill](https://github.com/AnandGutte/awesome-agent-skills/issues/new?template=submit-skill.yml)** · [Browse the directory](https://anandgutte.github.io/awesome-agent-skills/) · [Contributing](CONTRIBUTING.md)
 
-A community-curated directory of **161 Agent Skills** for Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, GitHub Copilot, Cursor, and more.
+A community-curated directory of **164 Agent Skills** for Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, GitHub Copilot, Cursor, and more.
 
 Find actual `SKILL.md` packages by task and check upstream ownership, licensing, install options, and review evidence before use. The directory is independent of the listed publishers. Submissions are free for individuals and organizations.
 
@@ -37,7 +37,7 @@ Ordered by individual skills.sh installs in the committed snapshot. See each pag
 
 ## Browse by category
 
-- [Software engineering](#software-engineering) (19)
+- [Software engineering](#software-engineering) (21)
 - [AI and automation](#ai-and-automation) (11)
 - [Writing and storytelling](#writing-and-storytelling) (13)
 - [Video and animation](#video-and-animation) (17)
@@ -46,7 +46,7 @@ Ordered by individual skills.sh installs in the committed snapshot. See each pag
 - [Cybersecurity](#cybersecurity) (13)
 - [UI/UX and design](#uiux-and-design) (23)
 - [Productivity](#productivity) (16)
-- [Testing and QA](#testing-and-qa) (17)
+- [Testing and QA](#testing-and-qa) (18)
 
 Skill pages include install commands, agent evidence, and caveats. Legacy sources and maintainer-authored listings are marked below. Inspect upstream code and documents before use. Read the [security policy](SECURITY.md) and [catalog methodology](docs/METHODOLOGY.md).
 
@@ -68,6 +68,8 @@ Skill pages include install commands, agent evidence, and caveats. Legacy source
 | [Superpowers Finishing a Development Branch](https://anandgutte.github.io/awesome-agent-skills/skills/finishing-a-development-branch/) · [source](https://github.com/obra/superpowers) | Verify completed work and choose how to land or preserve a development branch. | Jesse Vincent and Superpowers contributors | [MIT](https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/LICENSE) | Metadata verified |
 | [Superpowers Git Worktrees](https://anandgutte.github.io/awesome-agent-skills/skills/using-git-worktrees/) · [source](https://github.com/obra/superpowers) | Set up isolated checkouts and establish a clean baseline for development tasks. | Jesse Vincent and Superpowers contributors | [MIT](https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/LICENSE) | Metadata verified |
 | [Superpowers Receiving Code Review](https://anandgutte.github.io/awesome-agent-skills/skills/receiving-code-review/) · [source](https://github.com/obra/superpowers) | Evaluate review comments against the code and verify fixes as feedback is addressed. | Jesse Vincent and Superpowers contributors | [MIT](https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/LICENSE) | Metadata verified |
+| [Swift Concurrency](https://anandgutte.github.io/awesome-agent-skills/skills/swift-concurrency/) · [source](https://github.com/AvdLee/Swift-Concurrency-Agent-Skill) | Trace Swift 6 compiler warnings to the isolation boundary between tasks and actors before changing shared state. | Antoine van der Lee | [MIT](https://github.com/AvdLee/Swift-Concurrency-Agent-Skill/blob/73194a07a3f1ae43bcd0a2c985a9c49c0a8d371f/LICENSE) | Metadata verified |
+| [SwiftUI Pro](https://anandgutte.github.io/awesome-agent-skills/skills/swiftui-pro/) · [source](https://github.com/twostraws/SwiftUI-Agent-Skill) | Review SwiftUI screens for VoiceOver gaps, unnecessary redraws and APIs that exceed the app’s deployment target. | Paul Hudson | [MIT](https://github.com/twostraws/SwiftUI-Agent-Skill/blob/f2920b63995263f57b3e198674e89a602efba6d2/LICENSE) | Metadata verified |
 | [Transformers.js](https://anandgutte.github.io/awesome-agent-skills/skills/transformers-js/) · [source](https://github.com/huggingface/skills) | Run compatible Hugging Face models in JavaScript environments using Transformers.js. | Hugging Face | [Apache-2.0](https://github.com/huggingface/skills/blob/b76dfd959d2b2efdd4ccd385df702a962b659cf2/LICENSE) | Metadata verified |
 | [Upgrading React Native](https://anandgutte.github.io/awesome-agent-skills/skills/upgrading-react-native/) · [source](https://github.com/callstackincubator/agent-skills) | Plan a React Native version upgrade and work through native project and dependency changes. | Callstack | [MIT](https://github.com/callstackincubator/agent-skills/blob/59e9d17446a248b21d86f078fcd0bd2d36db1ca4/LICENSE) | Metadata verified |
 | [Vercel React Best Practices](https://anandgutte.github.io/awesome-agent-skills/skills/vercel-react-best-practices/) · [source](https://github.com/vercel-labs/agent-skills) | Use React and Next.js performance guidance to review data fetching, bundles, rendering, and interactions. | Vercel | [MIT](https://github.com/vercel-labs/agent-skills/blob/5a37a6329fbad3666c3207392a6a7c0110e92efb/skills/react-best-practices/SKILL.md) | Metadata verified |
@@ -258,6 +260,7 @@ Skill pages include install commands, agent evidence, and caveats. Legacy source
 | [Superpowers Systematic Debugging](https://anandgutte.github.io/awesome-agent-skills/skills/systematic-debugging/) · [source](https://github.com/obra/superpowers) | Investigate root causes and test a hypothesis before changing a failing system. | Jesse Vincent and Superpowers contributors | [MIT](https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/LICENSE) | Metadata verified |
 | [Superpowers Test-driven Development](https://anandgutte.github.io/awesome-agent-skills/skills/test-driven-development/) · [source](https://github.com/obra/superpowers) | Work through a failing test, a minimal passing implementation, and a focused refactor. | Jesse Vincent and Superpowers contributors | [MIT](https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/LICENSE) | Metadata verified |
 | [Superpowers Verification Before Completion](https://anandgutte.github.io/awesome-agent-skills/skills/verification-before-completion/) · [source](https://github.com/obra/superpowers) | Gather fresh command output before reporting that work is complete or that tests pass. | Jesse Vincent and Superpowers contributors | [MIT](https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/LICENSE) | Metadata verified |
+| [Swift Testing Expert](https://anandgutte.github.io/awesome-agent-skills/skills/swift-testing-expert/) · [source](https://github.com/AvdLee/Swift-Testing-Agent-Skill) | Trace flaky tests to shared state and migrate suitable XCTest cases to parameterized Swift Testing suites. | Antoine van der Lee | [MIT](https://github.com/AvdLee/Swift-Testing-Agent-Skill/blob/798e9b1a2bcac164d4f0c781908199e754f0bab6/LICENSE) | Metadata verified |
 | [Triage Frontend Issues with Sentry](https://anandgutte.github.io/awesome-agent-skills/skills/triage-frontend-issues/) · [source](https://github.com/getsentry/skills) | Use Sentry evidence to diagnose and verify fixes for frontend errors. | Sentry | [Apache-2.0](https://github.com/getsentry/skills/blob/a582c51ee29d0f35e6ac321340796f77d43da733/LICENSE) | Metadata verified |
 | [Web App Testing](https://anandgutte.github.io/awesome-agent-skills/skills/webapp-testing/) · [source](https://github.com/anthropics/skills) | Exercise local web apps in Playwright, inspect browser logs, and capture screenshots during testing. | Anthropic | [Apache-2.0](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/webapp-testing/LICENSE.txt) | Metadata verified |
 

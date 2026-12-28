@@ -1,0 +1,29 @@
+{
+  "title": "SwiftUI Pro",
+  "description": "Review SwiftUI screens for VoiceOver gaps, unnecessary redraws and APIs that exceed the app’s deployment target.",
+  "author": "Paul Hudson",
+  "repo": "twostraws/SwiftUI-Agent-Skill",
+  "revision": "f2920b63995263f57b3e198674e89a602efba6d2",
+  "path": "swiftui-pro/SKILL.md",
+  "skill": "swiftui-pro",
+  "category": "engineering",
+  "origin": "community",
+  "added": "2026-12-28",
+  "license": {
+    "name": "MIT",
+    "path": "LICENSE"
+  },
+  "install": "repo",
+  "agents_path": "README.md",
+  "agents": {
+    "documented": [
+      "claude-code",
+      "codex"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-28"
+  },
+  "note": "Needs view source and the deployment target. Check suggested changes against the project’s Xcode SDK."
+}
