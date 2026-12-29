@@ -1,0 +1,31 @@
+{
+  "title": "Android Adaptive Layouts",
+  "description": "Adapt a Compose screen to tablets and foldables with split panes and navigation rails while preserving the user's place as the window changes size.",
+  "author": "Google LLC",
+  "repo": "android/skills",
+  "revision": "c3391a1fd07434c7d4e4b34838cbca26e5f569d0",
+  "path": "jetpack-compose/adaptive/SKILL.md",
+  "skill": "adaptive",
+  "category": "design",
+  "origin": "official",
+  "added": "2026-12-29",
+  "publisher_path": "README.md",
+  "license": {
+    "name": "Apache-2.0",
+    "path": "LICENSE.txt"
+  },
+  "install": "upstream",
+  "install_path": "README.md",
+  "agents_path": "README.md",
+  "agents": {
+    "documented": [
+      "claude-code",
+      "codex"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-29"
+  },
+  "note": "Requires Compose on every screen and Jetpack Navigation 3. The workflow edits layouts and navigation, may add screenshot testing dependencies, and runs local builds and tests. Review screenshot differences before accepting changes."
+}
