@@ -4,7 +4,7 @@
 
 **[Submit Your Skill](https://github.com/AnandGutte/awesome-agent-skills/issues/new?template=submit-skill.yml)** · [Browse the directory](https://anandgutte.github.io/awesome-agent-skills/) · [Contributing](CONTRIBUTING.md)
 
-A community-curated directory of **165 Agent Skills** for Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, GitHub Copilot, Cursor, and more.
+A community-curated directory of **166 Agent Skills** for Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, GitHub Copilot, Cursor, and more.
 
 Find actual `SKILL.md` packages by task and check upstream ownership, licensing, install options, and review evidence before use. The directory is independent of the listed publishers. Submissions are free for individuals and organizations.
 
@@ -45,7 +45,7 @@ Ordered by individual skills.sh installs in the committed snapshot. See each pag
 - [Research and data analysis](#research-and-data-analysis) (20)
 - [Cybersecurity](#cybersecurity) (13)
 - [UI/UX and design](#uiux-and-design) (23)
-- [Productivity](#productivity) (17)
+- [Productivity](#productivity) (18)
 - [Testing and QA](#testing-and-qa) (18)
 
 Skill pages include install commands, agent evidence, and caveats. Legacy sources and maintainer-authored listings are marked below. Inspect upstream code and documents before use. Read the [security policy](SECURITY.md) and [catalog methodology](docs/METHODOLOGY.md).
@@ -232,6 +232,7 @@ Skill pages include install commands, agent evidence, and caveats. Legacy source
 | [Grill Me](https://anandgutte.github.io/awesome-agent-skills/skills/grill-me/) · [source](https://github.com/mattpocock/skills) | Interrogate a proposed plan through focused questions until assumptions and unresolved decisions are clear. | Matt Pocock | [MIT](https://github.com/mattpocock/skills/blob/72188b29f453b07d5759c56e303e1542cb1cea92/LICENSE) | Metadata verified |
 | [Grill with Docs](https://anandgutte.github.io/awesome-agent-skills/skills/grill-with-docs/) · [source](https://github.com/mattpocock/skills) | Probe a design proposal using the project’s written domain terms and architectural decisions. | Matt Pocock | [MIT](https://github.com/mattpocock/skills/blob/72188b29f453b07d5759c56e303e1542cb1cea92/LICENSE) | Metadata verified |
 | [Handoff](https://anandgutte.github.io/awesome-agent-skills/skills/handoff/) · [source](https://github.com/mattpocock/skills) | Write a durable summary of current work for another agent to pick up. | Matt Pocock | [MIT](https://github.com/mattpocock/skills/blob/72188b29f453b07d5759c56e303e1542cb1cea92/LICENSE) | Metadata verified |
+| [Mary4Beauty](https://anandgutte.github.io/awesome-agent-skills/skills/mary4beauty/) · [source](https://github.com/Mary4Beauty/mary4beauty-skills) | Compare treatment prices and plan a first visit to the Fellbach studio with directions and a link to the appropriate booking calendar. | Mary4Beauty | [MIT](https://github.com/Mary4Beauty/mary4beauty-skills/blob/39775769dd39ed7d94393ce67680fe458e7963ce/LICENSE) | Community submitted |
 | [Planning with Files](https://anandgutte.github.io/awesome-agent-skills/skills/planning-with-files/) · [source](https://github.com/OthmanAdi/planning-with-files) | Keep persistent plans, research findings, and progress notes for long-running agent tasks. | Othman Adi | [MIT](https://github.com/OthmanAdi/planning-with-files/blob/d2ad4277f0adc69f4b69444e53411e989ee4f997/LICENSE) | Metadata verified |
 | [PowerPoint Presentations](https://anandgutte.github.io/awesome-agent-skills/skills/pptx/) · [source](https://github.com/anthropics/skills) | Create, edit, and inspect presentation decks, including layouts and export checks. | Anthropic | [Apache-2.0](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/pptx/LICENSE.txt) | Metadata verified |
 | [Shuffle Social Calendar](https://anandgutte.github.io/awesome-agent-skills/skills/shuffle-social-calendar/) · [source](https://github.com/cherry-nft/shuffle-social-calendar) | Review scheduled posts across selected connected social profiles, identify open days, and distinguish missing schedule data from confirmed gaps. | Shuffle (DNFT, Inc.) | [MIT-0](https://github.com/cherry-nft/shuffle-social-calendar/blob/2ae61e6ce60f8e50717c902cab41d8dea73d66f2/LICENSE) | Community submitted |
