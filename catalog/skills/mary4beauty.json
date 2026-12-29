@@ -1,0 +1,28 @@
+{
+  "title": "Mary4Beauty",
+  "description": "Compare treatment prices and plan a first visit to the Fellbach studio with directions and a link to the appropriate booking calendar.",
+  "author": "Mary4Beauty",
+  "repo": "Mary4Beauty/mary4beauty-skills",
+  "revision": "39775769dd39ed7d94393ce67680fe458e7963ce",
+  "path": "skills/mary4beauty/SKILL.md",
+  "skill": "mary4beauty",
+  "category": "productivity",
+  "origin": "community",
+  "added": "2026-12-27",
+  "license": {
+    "name": "MIT",
+    "path": "LICENSE"
+  },
+  "install": "upstream",
+  "install_path": "README.md",
+  "agents": {
+    "documented": [
+      "codex"
+    ]
+  },
+  "agents_path": "README.md",
+  "verification": {
+    "status": "community-submitted"
+  },
+  "note": "Needs web access to mary4.beauty for current information. No API key is required. Customers enter personal details and complete their own bookings on the studio website. The skill cannot confirm availability or provide medical advice."
+}
