@@ -1,0 +1,30 @@
+{
+  "title": "Grades.com Review Management",
+  "description": "Find reviews that still need a reply, draft replies for the owner to approve, build review reports and send review requests through the Grades.com Reviews MCP server.",
+  "author": "Grades.com",
+  "repo": "smart-sites/grades-reviews-mcp",
+  "revision": "21dc1054e7156cc91c122395527f921363933d2b",
+  "path": "skills/review-management/SKILL.md",
+  "skill": "review-management",
+  "category": "productivity",
+  "license": {
+    "name": "Apache-2.0",
+    "path": "LICENSE"
+  },
+  "install": "repo",
+  "agents": {
+    "documented": [
+      "claude-code",
+      "codex",
+      "cursor",
+      "gemini-cli"
+    ]
+  },
+  "agents_path": "README.md",
+  "note": "Needs the hosted Grades.com Reviews MCP server (https://mcp.grades.com/mcp) and a Grades.com account; paid plans with a 14-day free trial. Sign-in is OAuth in the agent's MCP client. Tools that send review requests or post replies preview first and act only after the user confirms. No runtime installation test was performed.",
+  "origin": "community",
+  "added": "2026-12-28",
+  "verification": {
+    "status": "community-submitted"
+  }
+}
