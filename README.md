@@ -4,7 +4,7 @@
 
 **[Submit Your Skill](https://github.com/AnandGutte/awesome-agent-skills/issues/new?template=submit-skill.yml)** · [Browse the directory](https://anandgutte.github.io/awesome-agent-skills/) · [Contributing](CONTRIBUTING.md)
 
-A community-curated directory of **166 Agent Skills** for Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, GitHub Copilot, Cursor, and more.
+A community-curated directory of **168 Agent Skills** for Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, GitHub Copilot, Cursor, and more.
 
 Find actual `SKILL.md` packages by task and check upstream ownership, licensing, install options, and review evidence before use. The directory is independent of the listed publishers. Submissions are free for individuals and organizations.
 
@@ -42,10 +42,10 @@ Ordered by individual skills.sh installs in the committed snapshot. See each pag
 - [Writing and storytelling](#writing-and-storytelling) (13)
 - [Video and animation](#video-and-animation) (17)
 - [Audio and voice generation](#audio-and-voice-generation) (12)
-- [Research and data analysis](#research-and-data-analysis) (20)
+- [Research and data analysis](#research-and-data-analysis) (21)
 - [Cybersecurity](#cybersecurity) (13)
 - [UI/UX and design](#uiux-and-design) (23)
-- [Productivity](#productivity) (18)
+- [Productivity](#productivity) (19)
 - [Testing and QA](#testing-and-qa) (18)
 
 Skill pages include install commands, agent evidence, and caveats. Legacy sources and maintainer-authored listings are marked below. Inspect upstream code and documents before use. Read the [security policy](SECURITY.md) and [catalog methodology](docs/METHODOLOGY.md).
@@ -160,6 +160,7 @@ Skill pages include install commands, agent evidence, and caveats. Legacy source
 | [Context7 CLI](https://anandgutte.github.io/awesome-agent-skills/skills/context7-cli/) · [source](https://github.com/upstash/context7) | Use the Context7 command-line workflow to locate library documentation and retrieve relevant examples. | Upstash | [MIT](https://github.com/upstash/context7/blob/864b5aaa70c18658aa052de12e7d19ef9ba49cc4/LICENSE) | Metadata verified |
 | [Context7 Find Docs](https://anandgutte.github.io/awesome-agent-skills/skills/find-docs/) · [source](https://github.com/upstash/context7) | Look up framework or library documentation using Context7 as a source for version-aware examples. | Upstash | [MIT](https://github.com/upstash/context7/blob/864b5aaa70c18658aa052de12e7d19ef9ba49cc4/LICENSE) | Metadata verified |
 | [Excel Spreadsheets](https://anandgutte.github.io/awesome-agent-skills/skills/xlsx/) · [source](https://github.com/anthropics/skills) | Analyze and produce spreadsheets with formulas, formatting, and recalculation checks. | Anthropic | [Apache-2.0](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/xlsx/LICENSE.txt) | Metadata verified |
+| [Growth Autopsy](https://anandgutte.github.io/awesome-agent-skills/skills/growth-autopsy/) · [source](https://github.com/SebGuo/growth-autopsy) | Separate changes in traffic mix from changes in conversion within each segment, then identify which funnel losses to investigate first. | Sebastian Guo (SebGuo) | [No license found](https://github.com/SebGuo/growth-autopsy/blob/4c6e7f687b5b24f214b2e028438e30badd9a9be4/README.md) | Community submitted |
 | [Health Vietnam Medical Q&A](https://anandgutte.github.io/awesome-agent-skills/skills/health-vietnam-medical-qa/) · [source](https://github.com/healthvietnam/healthvietnam.com) | Educational health, medication, and preventive care reference across 8 live languages using curated guides and safety boundary checks. | Health Vietnam | [CC-BY-4.0](https://github.com/healthvietnam/healthvietnam.com/blob/7334e6a10983ccb5701b15a32908112174cdd4f5/LICENSE) | Community submitted |
 | [Hugging Face Datasets](https://anandgutte.github.io/awesome-agent-skills/skills/huggingface-datasets/) · [source](https://github.com/huggingface/skills) | Build and maintain datasets on the Hugging Face Hub, including dataset cards and uploading workflows. | Hugging Face | [Apache-2.0](https://github.com/huggingface/skills/blob/b76dfd959d2b2efdd4ccd385df702a962b659cf2/LICENSE) | Metadata verified |
 | [Hugging Face Papers](https://anandgutte.github.io/awesome-agent-skills/skills/huggingface-papers/) · [source](https://github.com/huggingface/skills) | Find and organize research papers via the Hugging Face Hub. | Hugging Face | [Apache-2.0](https://github.com/huggingface/skills/blob/b76dfd959d2b2efdd4ccd385df702a962b659cf2/LICENSE) | Metadata verified |
@@ -233,6 +234,7 @@ Skill pages include install commands, agent evidence, and caveats. Legacy source
 | [Grill with Docs](https://anandgutte.github.io/awesome-agent-skills/skills/grill-with-docs/) · [source](https://github.com/mattpocock/skills) | Probe a design proposal using the project’s written domain terms and architectural decisions. | Matt Pocock | [MIT](https://github.com/mattpocock/skills/blob/72188b29f453b07d5759c56e303e1542cb1cea92/LICENSE) | Metadata verified |
 | [Handoff](https://anandgutte.github.io/awesome-agent-skills/skills/handoff/) · [source](https://github.com/mattpocock/skills) | Write a durable summary of current work for another agent to pick up. | Matt Pocock | [MIT](https://github.com/mattpocock/skills/blob/72188b29f453b07d5759c56e303e1542cb1cea92/LICENSE) | Metadata verified |
 | [HelloClaude](https://anandgutte.github.io/awesome-agent-skills/skills/helloclaude/) · [source](https://github.com/centollo17/helloclaude) | Turn an interview about your work and writing style into personal Claude preferences, project instructions and a reusable profile. | centollo17 | [MIT with Commons Clause v1.0](https://github.com/centollo17/helloclaude/blob/5b228fda526ad917785944d38ab2f444d1219dac/LICENSE) | Community submitted |
+| [Mary4Beauty](https://anandgutte.github.io/awesome-agent-skills/skills/mary4beauty/) · [source](https://github.com/Mary4Beauty/mary4beauty-skills) | Compare treatment prices and plan a first visit to the Fellbach studio with directions and a link to the appropriate booking calendar. | Mary4Beauty | [MIT](https://github.com/Mary4Beauty/mary4beauty-skills/blob/39775769dd39ed7d94393ce67680fe458e7963ce/LICENSE) | Community submitted |
 | [Planning with Files](https://anandgutte.github.io/awesome-agent-skills/skills/planning-with-files/) · [source](https://github.com/OthmanAdi/planning-with-files) | Keep persistent plans, research findings, and progress notes for long-running agent tasks. | Othman Adi | [MIT](https://github.com/OthmanAdi/planning-with-files/blob/d2ad4277f0adc69f4b69444e53411e989ee4f997/LICENSE) | Metadata verified |
 | [PowerPoint Presentations](https://anandgutte.github.io/awesome-agent-skills/skills/pptx/) · [source](https://github.com/anthropics/skills) | Create, edit, and inspect presentation decks, including layouts and export checks. | Anthropic | [Apache-2.0](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/pptx/LICENSE.txt) | Metadata verified |
 | [Shuffle Social Calendar](https://anandgutte.github.io/awesome-agent-skills/skills/shuffle-social-calendar/) · [source](https://github.com/cherry-nft/shuffle-social-calendar) | Review scheduled posts across selected connected social profiles, identify open days, and distinguish missing schedule data from confirmed gaps. | Shuffle (DNFT, Inc.) | [MIT-0](https://github.com/cherry-nft/shuffle-social-calendar/blob/2ae61e6ce60f8e50717c902cab41d8dea73d66f2/LICENSE) | Community submitted |
