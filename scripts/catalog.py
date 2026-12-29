@@ -16,7 +16,7 @@ SKILLS_SH = 'https://www.skills.sh/'
 STATUSES = {'community-submitted': 'Community submitted', 'metadata-verified': 'Metadata verified'}
 LICENSES = {'MIT', 'MIT-0', 'Apache-2.0', 'CC-BY-4.0', 'CC-BY-SA-4.0', 'BSD-2-Clause', 'BSD-3-Clause', 'ISC',
             'MPL-2.0', 'GPL-3.0-only', 'GPL-3.0-or-later', 'AGPL-3.0-only', 'Unlicense', '0BSD',
-            'Figma Developer Terms', 'Proprietary (UNLICENSED)', 'No license found'}
+            'MIT with Commons Clause v1.0', 'Figma Developer Terms', 'Proprietary (UNLICENSED)', 'No license found'}
 
 
 def unique_keys(pairs):

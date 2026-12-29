@@ -1,0 +1,28 @@
+{
+  "title": "HelloClaude",
+  "description": "Turn an interview about your work and writing style into personal Claude preferences, project instructions and a reusable profile.",
+  "author": "centollo17",
+  "repo": "centollo17/helloclaude",
+  "revision": "5b228fda526ad917785944d38ab2f444d1219dac",
+  "path": "skills/helloclaude/SKILL.md",
+  "skill": "helloclaude",
+  "category": "productivity",
+  "origin": "community",
+  "added": "2026-12-29",
+  "license": {
+    "name": "MIT with Commons Clause v1.0",
+    "path": "LICENSE"
+  },
+  "install": "upstream",
+  "install_path": "README.md",
+  "agents": {
+    "documented": [
+      "claude-code"
+    ]
+  },
+  "agents_path": "README.md",
+  "verification": {
+    "status": "community-submitted"
+  },
+  "note": "Requires Claude access. Interview answers go to Anthropic. Review CLAUDE.md edits before confirming. Optional Python analysis reads local documents, may follow file links and writes a potentially sensitive report. Check dependencies and review the report before sharing. The Commons Clause restricts sale."
+}
