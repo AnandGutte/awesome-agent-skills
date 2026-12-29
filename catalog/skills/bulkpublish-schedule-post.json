@@ -1,0 +1,24 @@
+{
+  "title": "BulkPublish Schedule Post",
+  "description": "Create, schedule or publish social media posts on connected accounts, with per-network text, media and post formats.",
+  "author": "BulkPublish",
+  "repo": "bulkpublish/bulkpublish-ai-toolkit",
+  "revision": "7e5beaab9703364f068102245de1e8d0063b98bc",
+  "path": "skills/schedule-post/SKILL.md",
+  "skill": "schedule-post",
+  "category": "productivity",
+  "origin": "official",
+  "publisher_path": "README.md",
+  "added": "2026-12-29",
+  "license": {
+    "name": "MIT",
+    "path": "LICENSE"
+  },
+  "install": "upstream",
+  "install_path": "README.md",
+  "agents": {},
+  "verification": {
+    "status": "community-submitted"
+  },
+  "note": "Requires a BulkPublish account and MCP connection. Hosted sign-in uses an API key on the BulkPublish page. Post text and media go to BulkPublish and can be published to connected accounts. Team approval is optional for users with publishing rights. A free plan is available with higher limits on paid plans. No runtime installation test was performed."
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Swift Concurrency",
+  "description": "Trace Swift 6 compiler warnings to the isolation boundary between tasks and actors before changing shared state.",
+  "author": "Antoine van der Lee",
+  "repo": "AvdLee/Swift-Concurrency-Agent-Skill",
+  "revision": "73194a07a3f1ae43bcd0a2c985a9c49c0a8d371f",
+  "path": "skills/swift-concurrency/SKILL.md",
+  "skill": "swift-concurrency",
+  "category": "engineering",
+  "origin": "community",
+  "added": "2026-12-28",
+  "license": {
+    "name": "MIT",
+    "path": "LICENSE"
+  },
+  "install": "repo",
+  "agents_path": "README.md",
+  "agents": {
+    "documented": [
+      "claude-code",
+      "codex"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-28"
+  },
+  "note": "Needs source, compiler diagnostics and isolation settings. Review suggested changes before rebuilding the project. The guide promotes RocketTrace for performance issues. Its use is optional."
+}
