@@ -1,0 +1,23 @@
+{
+  "title": "Growth Autopsy",
+  "description": "Separate changes in traffic mix from changes in conversion within each segment, then identify which funnel losses to investigate first.",
+  "author": "Sebastian Guo (SebGuo)",
+  "repo": "SebGuo/growth-autopsy",
+  "revision": "4c6e7f687b5b24f214b2e028438e30badd9a9be4",
+  "path": "skills/growth-autopsy/SKILL.md",
+  "skill": "growth-autopsy",
+  "category": "data",
+  "origin": "community",
+  "added": "2026-12-29",
+  "license": {
+    "name": "No license found",
+    "path": "README.md"
+  },
+  "install": "upstream",
+  "install_path": "README.md",
+  "agents": {},
+  "verification": {
+    "status": "community-submitted"
+  },
+  "note": "Source-only listing. No published license was found at the pinned revision. Use aggregate or redacted counts. The worked example requires no live connection or paid Pro product. No redistribution rights are implied."
+}
