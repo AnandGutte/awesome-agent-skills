@@ -20,5 +20,5 @@
   "verification": {
     "status": "community-submitted"
   },
-  "note": "Needs a BulkPublish (https://www.bulkpublish.com) account and its MCP server connected. It can publish to public social accounts, so review posts before they go out. Free plan available; higher limits are paid. No runtime installation test performed."
+  "note": "Requires a BulkPublish account and MCP connection. Hosted sign-in uses an API key on the BulkPublish page. Post text and media go to BulkPublish and can be published to connected accounts. Team approval is optional for users with publishing rights. A free plan is available with higher limits on paid plans. No runtime installation test was performed."
 }
