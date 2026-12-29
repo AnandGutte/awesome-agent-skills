@@ -4,7 +4,7 @@
 
 **[Submit Your Skill](https://github.com/AnandGutte/awesome-agent-skills/issues/new?template=submit-skill.yml)** · [Browse the directory](https://anandgutte.github.io/awesome-agent-skills/) · [Contributing](CONTRIBUTING.md)
 
-A community-curated directory of **168 Agent Skills** for Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, GitHub Copilot, Cursor, and more.
+A community-curated directory of **170 Agent Skills** for Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, GitHub Copilot, Cursor, and more.
 
 Find actual `SKILL.md` packages by task and check upstream ownership, licensing, install options, and review evidence before use. The directory is independent of the listed publishers. Submissions are free for individuals and organizations.
 
@@ -25,7 +25,7 @@ Ordered by individual skills.sh installs in the committed snapshot. See each pag
 
 ## Official Skills
 
-[Browse 100 publisher-maintained skills](https://anandgutte.github.io/awesome-agent-skills/?view=official#catalog). The publisher label applies to the source of the skill.
+[Browse 102 publisher-maintained skills](https://anandgutte.github.io/awesome-agent-skills/?view=official#catalog). The publisher label applies to the source of the skill.
 
 ## Recently Added
 
@@ -37,14 +37,14 @@ Ordered by individual skills.sh installs in the committed snapshot. See each pag
 
 ## Browse by category
 
-- [Software engineering](#software-engineering) (21)
+- [Software engineering](#software-engineering) (22)
 - [AI and automation](#ai-and-automation) (11)
 - [Writing and storytelling](#writing-and-storytelling) (13)
 - [Video and animation](#video-and-animation) (17)
 - [Audio and voice generation](#audio-and-voice-generation) (12)
 - [Research and data analysis](#research-and-data-analysis) (21)
 - [Cybersecurity](#cybersecurity) (13)
-- [UI/UX and design](#uiux-and-design) (23)
+- [UI/UX and design](#uiux-and-design) (24)
 - [Productivity](#productivity) (19)
 - [Testing and QA](#testing-and-qa) (18)
 
@@ -54,6 +54,7 @@ Skill pages include install commands, agent evidence, and caveats. Legacy source
 
 | Skill | What it does | Publisher / author | License | Review |
 | --- | --- | --- | --- | --- |
+| [Android Edge-to-Edge](https://anandgutte.github.io/awesome-agent-skills/skills/android-edge-to-edge/) · [source](https://github.com/android/skills) | Fix controls hidden by system bars or the keyboard and check how scrolling lists and dialogs handle screen insets. | Google LLC | [Apache-2.0](https://github.com/android/skills/blob/c3391a1fd07434c7d4e4b34838cbca26e5f569d0/LICENSE.txt) | Metadata verified |
 | [API and Interface Design](https://anandgutte.github.io/awesome-agent-skills/skills/api-and-interface-design/) · [source](https://github.com/addyosmani/agent-skills) | Define stable contracts and evolve API shapes with compatibility and long-term maintenance in view. | Addy Osmani | [MIT](https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/LICENSE) | Metadata verified |
 | [Callstack React Native Best Practices](https://anandgutte.github.io/awesome-agent-skills/skills/react-native-best-practices/) · [source](https://github.com/callstackincubator/agent-skills) | Investigate React Native performance in rendering, animation, lists, and native integration. | Callstack | [MIT](https://github.com/callstackincubator/agent-skills/blob/59e9d17446a248b21d86f078fcd0bd2d36db1ca4/LICENSE) | Metadata verified |
 | [CI/CD and Automation](https://anandgutte.github.io/awesome-agent-skills/skills/ci-cd-and-automation/) · [source](https://github.com/addyosmani/agent-skills) | Set up repeatable build, test, and deployment checks for a software project. | Addy Osmani | [MIT](https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/LICENSE) | Metadata verified |
@@ -199,6 +200,7 @@ Skill pages include install commands, agent evidence, and caveats. Legacy source
 | --- | --- | --- | --- | --- |
 | [Accessibility Engineering](https://anandgutte.github.io/awesome-agent-skills/skills/accessibility-engineering/) · [source](https://github.com/addyosmani/agent-skills) | Assess how users operate an interface with assistive technology and address accessibility regressions. | Addy Osmani | [MIT](https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/LICENSE) | Metadata verified |
 | [Algorithmic Art](https://anandgutte.github.io/awesome-agent-skills/skills/algorithmic-art/) · [source](https://github.com/anthropics/skills) | Build generative illustrations with p5.js, seeded randomness, and adjustable parameters for exploration. | Anthropic | [Apache-2.0](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/algorithmic-art/LICENSE.txt) | Metadata verified |
+| [Android Adaptive Layouts](https://anandgutte.github.io/awesome-agent-skills/skills/android-adaptive/) · [source](https://github.com/android/skills) | Adapt a Compose screen to tablets and foldables with split panes and navigation rails while preserving the user's place as the window changes size. | Google LLC | [Apache-2.0](https://github.com/android/skills/blob/c3391a1fd07434c7d4e4b34838cbca26e5f569d0/LICENSE.txt) | Metadata verified |
 | [Anthropic Brand Guidelines](https://anandgutte.github.io/awesome-agent-skills/skills/brand-guidelines/) · [source](https://github.com/anthropics/skills) | Apply Anthropic’s published colors and typography to artifacts that need its visual identity. | Anthropic | [Apache-2.0](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/brand-guidelines/LICENSE.txt) | Metadata verified |
 | [Baoyu Article Illustrator](https://anandgutte.github.io/awesome-agent-skills/skills/baoyu-article-illustrator/) · [source](https://github.com/JimLiu/baoyu-skills) | Plan editorial illustrations around an article’s key ideas and choose an illustration style. | Jim Liu (Baoyu) | [MIT](https://github.com/JimLiu/baoyu-skills/blob/bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c/LICENSE) | Metadata verified |
 | [Baoyu Diagram](https://anandgutte.github.io/awesome-agent-skills/skills/baoyu-diagram/) · [source](https://github.com/JimLiu/baoyu-skills) | Convert concepts and processes into structured diagrams that explain relationships visually. | Jim Liu (Baoyu) | [MIT](https://github.com/JimLiu/baoyu-skills/blob/bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c/LICENSE) | Metadata verified |

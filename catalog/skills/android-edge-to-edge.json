@@ -1,0 +1,31 @@
+{
+  "title": "Android Edge-to-Edge",
+  "description": "Fix controls hidden by system bars or the keyboard and check how scrolling lists and dialogs handle screen insets.",
+  "author": "Google LLC",
+  "repo": "android/skills",
+  "revision": "c3391a1fd07434c7d4e4b34838cbca26e5f569d0",
+  "path": "system/edge-to-edge/SKILL.md",
+  "skill": "edge-to-edge",
+  "category": "engineering",
+  "origin": "official",
+  "added": "2026-12-29",
+  "publisher_path": "README.md",
+  "license": {
+    "name": "Apache-2.0",
+    "path": "LICENSE.txt"
+  },
+  "install": "upstream",
+  "install_path": "README.md",
+  "agents_path": "README.md",
+  "agents": {
+    "documented": [
+      "claude-code",
+      "codex"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-29"
+  },
+  "note": "Requires Jetpack Compose. The guide directs the agent to raise targetSdk to 35 if lower, edit activity and layout code, and run the project’s Gradle build. Review platform behavior changes before upgrading."
+}
