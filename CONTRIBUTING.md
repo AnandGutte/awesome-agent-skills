@@ -13,6 +13,14 @@ Anyone may submit a skill, including individual developers, maintainers, and org
 - A useful scope and distinct upstream identity. Prefer the original package over mirrors or forks with superficial changes. A plugin or MCP repository can qualify through an actual packaged skill.
 - Safe purpose and disclosed side effects, including credentials, tool permissions, service charges, or scripts. Opaque downloads, undisclosed data transfers, malicious instructions, exploit workflows, and misleading claims are grounds for removal or rejection.
 
+## Your first pull request
+
+[Create your fork](https://github.com/AnandGutte/awesome-agent-skills/fork) and clone it. Start a branch from the latest main. You can fix a broken source, clarify a permission or add a missing skill. Please explain the change and link evidence. No star, payment or promotion is required.
+
+For a new entry, copy [the example](catalog/example.json) into catalog/skills/ with a unique lowercase filename. Open the upstream SKILL.md on GitHub and press Y to pin it. Copy the 40-character revision and file path into your JSON. Use the name from the manifest and the current listing date. Include setup costs and any data sent off-device. A [real example](catalog/skills/bulkpublish-schedule-post.json) shows how to link an installation guide.
+
+Run the checks below with Python 3.10 or later. Commit the catalog file and generated README on your branch, push it, then [open a pull request](https://github.com/AnandGutte/awesome-agent-skills/compare) using “compare across forks”. Link any existing issue with “Closes #123”, replacing 123 with its number. If you want help, use the issue form instead.
+
 ## Submit through an issue
 
 Open the submission form and provide the `SKILL.md` permalink, a description, and whatever evidence you have. An optional field can be left blank. A maintainer will check the source and help prepare the listing. A pending proposal stays in its issue or pull request until a maintainer accepts it.

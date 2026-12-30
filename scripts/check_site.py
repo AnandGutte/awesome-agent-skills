@@ -30,6 +30,14 @@ def main():
     root = (ROOT / 'dist').resolve()
     paths = {root / 'index.html': config['website']}
     paths.update({root / skill_page(s) / 'index.html': config['website'] + skill_page(s) for s in skills})
+    paths[root / 'weekly/index.html'] = config['website'] + 'weekly/'
+    for key in config['categories']:
+        paths[root / 'collections' / key / 'index.html'] = config['website'] + 'collections/' + key + '/'
+    items = ElementTree.parse(root / 'feed.xml').findall('./channel/item')
+    latest = sorted(skills, key=lambda s: s['added'], reverse=True)[:30]
+    for field in ('guid', 'link'):
+        require([i.findtext(field) for i in items] == [config['website'] + skill_page(s) for s in latest],
+                'RSS must list the latest skill URLs in order')
     pages = {path: Page(path) for path in paths}
     for path, page in pages.items():
         require(page.canonical == [paths[path]], f'incorrect canonical on {path}')
