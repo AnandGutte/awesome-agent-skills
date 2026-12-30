@@ -2,11 +2,13 @@
 
 # Awesome Agent Skills
 
-**[Submit Your Skill](https://github.com/AnandGutte/awesome-agent-skills/issues/new?template=submit-skill.yml)** · [Browse the directory](https://anandgutte.github.io/awesome-agent-skills/) · [Contributing](CONTRIBUTING.md)
+**[Browse skills](https://anandgutte.github.io/awesome-agent-skills/)** · [Submit via pull request](CONTRIBUTING.md#your-first-pull-request) · [Suggest a skill](https://github.com/AnandGutte/awesome-agent-skills/issues/new?template=submit-skill.yml) · [Weekly roundup](https://anandgutte.github.io/awesome-agent-skills/weekly/) · [RSS](https://anandgutte.github.io/awesome-agent-skills/feed.xml)
 
 A community-curated directory of **170 Agent Skills** for Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, GitHub Copilot, Cursor, and more.
 
 Find actual `SKILL.md` packages by task and check upstream ownership, licensing, install options, and review evidence before use. The directory is independent of the listed publishers. Submissions are free for individuals and organizations.
+
+If this directory helps you, [star it on GitHub](https://github.com/AnandGutte/awesome-agent-skills) or [join the contributors](https://github.com/AnandGutte/awesome-agent-skills/graphs/contributors) by fixing a listing.
 
 ## Popular Skills
 
@@ -32,6 +34,8 @@ Ordered by individual skills.sh installs in the committed snapshot. See each pag
 [View the latest directory additions](https://anandgutte.github.io/awesome-agent-skills/?view=recent#catalog). Dates are directory inclusion dates.
 
 ## Community Contributions
+
+Community highlights · [BulkPublish scheduling](https://github.com/AnandGutte/awesome-agent-skills/pull/27) · [Orkas composition review](https://github.com/AnandGutte/awesome-agent-skills/pull/17) · [All contributors](https://github.com/AnandGutte/awesome-agent-skills/graphs/contributors)
 
 [Submit a skill](https://github.com/AnandGutte/awesome-agent-skills/issues/new?template=submit-skill.yml), [suggest a correction](https://github.com/AnandGutte/awesome-agent-skills/issues/new?template=correction.yml), [request removal](https://github.com/AnandGutte/awesome-agent-skills/issues/new?template=removal.yml), or [open a pull request](https://github.com/AnandGutte/awesome-agent-skills/compare). The review criteria and verification labels are described in [CONTRIBUTING.md](CONTRIBUTING.md).
 
