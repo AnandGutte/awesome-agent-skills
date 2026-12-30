@@ -1,0 +1,31 @@
+{
+  "title": "Android Gradle Plugin 9 Migration",
+  "description": "Move Android modules to built-in Kotlin and the new Gradle DSL, then check annotation processors and custom BuildConfig fields for migration gaps.",
+  "author": "Google LLC",
+  "repo": "android/skills",
+  "revision": "c3391a1fd07434c7d4e4b34838cbca26e5f569d0",
+  "path": "build-system/agp/agp-9-upgrade/SKILL.md",
+  "skill": "agp-9-upgrade",
+  "category": "engineering",
+  "origin": "official",
+  "added": "2026-12-30",
+  "publisher_path": "README.md",
+  "license": {
+    "name": "Apache-2.0",
+    "path": "LICENSE.txt"
+  },
+  "install": "upstream",
+  "install_path": "README.md",
+  "agents_path": "README.md",
+  "agents": {
+    "documented": [
+      "claude-code",
+      "codex"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-30"
+  },
+  "note": "Excludes Kotlin Multiplatform. Start with Android Studio Upgrade Assistant for older projects and check Gradle and JDK compatibility. Edits build files and removes obsolete flags. Sync and dry runs can execute project configuration and download dependencies. Use a trusted checkout."
+}
