@@ -1,0 +1,31 @@
+{
+  "title": "Android XML to Jetpack Compose",
+  "description": "Convert one Android layout to Compose while keeping surrounding Views in place. Compare a preview with the original screen and add a UI regression test.",
+  "author": "Google LLC",
+  "repo": "android/skills",
+  "revision": "c3391a1fd07434c7d4e4b34838cbca26e5f569d0",
+  "path": "jetpack-compose/migration/migrate-xml-views-to-jetpack-compose/SKILL.md",
+  "skill": "migrate-xml-views-to-jetpack-compose",
+  "category": "engineering",
+  "origin": "official",
+  "added": "2026-12-31",
+  "publisher_path": "README.md",
+  "license": {
+    "name": "Apache-2.0",
+    "path": "LICENSE.txt"
+  },
+  "install": "upstream",
+  "install_path": "README.md",
+  "agents_path": "README.md",
+  "agents": {
+    "documented": [
+      "claude-code",
+      "codex"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2026-12-31"
+  },
+  "note": "Requires an Android project and Gradle. Sync may fetch dependencies and run project code. Use redacted screenshots if sharing with an agent. Emulator tests may capture screen data. The workflow edits UI and build files and deletes unused XML and legacy tests. Review deletions before committing."
+}
