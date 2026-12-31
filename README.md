@@ -4,7 +4,7 @@
 
 **[Browse skills](https://anandgutte.github.io/awesome-agent-skills/)** · [Submit via pull request](CONTRIBUTING.md#your-first-pull-request) · [Suggest a skill](https://github.com/AnandGutte/awesome-agent-skills/issues/new?template=submit-skill.yml) · [Weekly roundup](https://anandgutte.github.io/awesome-agent-skills/weekly/) · [RSS](https://anandgutte.github.io/awesome-agent-skills/feed.xml)
 
-A community-curated directory of **171 Agent Skills** for Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, GitHub Copilot, Cursor, and more.
+A community-curated directory of **172 Agent Skills** for Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, GitHub Copilot, Cursor, and more.
 
 Find actual `SKILL.md` packages by task and check upstream ownership, licensing, install options, and review evidence before use. The directory is independent of the listed publishers. Submissions are free for individuals and organizations.
 
@@ -27,7 +27,7 @@ Ordered by individual skills.sh installs in the committed snapshot. See each pag
 
 ## Official Skills
 
-[Browse 103 publisher-maintained skills](https://anandgutte.github.io/awesome-agent-skills/?view=official#catalog). The publisher label applies to the source of the skill.
+[Browse 104 publisher-maintained skills](https://anandgutte.github.io/awesome-agent-skills/?view=official#catalog). The publisher label applies to the source of the skill.
 
 ## Recently Added
 
@@ -41,7 +41,7 @@ Community highlights · [BulkPublish scheduling](https://github.com/AnandGutte/a
 
 ## Browse by category
 
-- [Software engineering](#software-engineering) (23)
+- [Software engineering](#software-engineering) (24)
 - [AI and automation](#ai-and-automation) (11)
 - [Writing and storytelling](#writing-and-storytelling) (13)
 - [Video and animation](#video-and-animation) (17)
@@ -60,6 +60,7 @@ Skill pages include install commands, agent evidence, and caveats. Legacy source
 | --- | --- | --- | --- | --- |
 | [Android Edge-to-Edge](https://anandgutte.github.io/awesome-agent-skills/skills/android-edge-to-edge/) · [source](https://github.com/android/skills) | Fix controls hidden by system bars or the keyboard and check how scrolling lists and dialogs handle screen insets. | Google LLC | [Apache-2.0](https://github.com/android/skills/blob/c3391a1fd07434c7d4e4b34838cbca26e5f569d0/LICENSE.txt) | Metadata verified |
 | [Android Gradle Plugin 9 Migration](https://anandgutte.github.io/awesome-agent-skills/skills/android-agp-9/) · [source](https://github.com/android/skills) | Move Android modules to built-in Kotlin and the new Gradle DSL, then check annotation processors and custom BuildConfig fields for migration gaps. | Google LLC | [Apache-2.0](https://github.com/android/skills/blob/c3391a1fd07434c7d4e4b34838cbca26e5f569d0/LICENSE.txt) | Metadata verified |
+| [Android XML to Jetpack Compose](https://anandgutte.github.io/awesome-agent-skills/skills/android-xml-compose/) · [source](https://github.com/android/skills) | Convert one Android layout to Compose while keeping surrounding Views in place. Compare a preview with the original screen and add a UI regression test. | Google LLC | [Apache-2.0](https://github.com/android/skills/blob/c3391a1fd07434c7d4e4b34838cbca26e5f569d0/LICENSE.txt) | Metadata verified |
 | [API and Interface Design](https://anandgutte.github.io/awesome-agent-skills/skills/api-and-interface-design/) · [source](https://github.com/addyosmani/agent-skills) | Define stable contracts and evolve API shapes with compatibility and long-term maintenance in view. | Addy Osmani | [MIT](https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/LICENSE) | Metadata verified |
 | [Callstack React Native Best Practices](https://anandgutte.github.io/awesome-agent-skills/skills/react-native-best-practices/) · [source](https://github.com/callstackincubator/agent-skills) | Investigate React Native performance in rendering, animation, lists, and native integration. | Callstack | [MIT](https://github.com/callstackincubator/agent-skills/blob/59e9d17446a248b21d86f078fcd0bd2d36db1ca4/LICENSE) | Metadata verified |
 | [CI/CD and Automation](https://anandgutte.github.io/awesome-agent-skills/skills/ci-cd-and-automation/) · [source](https://github.com/addyosmani/agent-skills) | Set up repeatable build, test, and deployment checks for a software project. | Addy Osmani | [MIT](https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/LICENSE) | Metadata verified |
