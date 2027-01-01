@@ -1,0 +1,31 @@
+{
+  "title": "Android ANR Diagnosis",
+  "description": "Investigate an unresponsive Android app by tracing blocking calls to the thread that runs them or checking a stack dump for delays outside the app.",
+  "author": "Google LLC",
+  "repo": "android/skills",
+  "revision": "c3391a1fd07434c7d4e4b34838cbca26e5f569d0",
+  "path": "performance/anr-audit-and-fix/SKILL.md",
+  "skill": "anr-audit-and-fix",
+  "category": "engineering",
+  "origin": "official",
+  "added": "2027-01-01",
+  "publisher_path": "README.md",
+  "license": {
+    "name": "Apache-2.0",
+    "path": "LICENSE.txt"
+  },
+  "install": "upstream",
+  "install_path": "README.md",
+  "agents_path": "README.md",
+  "agents": {
+    "documented": [
+      "claude-code",
+      "codex"
+    ]
+  },
+  "verification": {
+    "status": "metadata-verified",
+    "checked": "2027-01-01"
+  },
+  "note": "Provide Android source or an Application Not Responding (ANR) stack dump. Redact sensitive log data before sharing with an agent. Optional Android 17 diagnostics use ADB to change per-app compatibility settings on a test device. General crashes and Perfetto traces are outside scope."
+}
