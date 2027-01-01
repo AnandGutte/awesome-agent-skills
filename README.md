@@ -4,7 +4,7 @@
 
 **[Browse skills](https://anandgutte.github.io/awesome-agent-skills/)** · [Submit via pull request](CONTRIBUTING.md#your-first-pull-request) · [Suggest a skill](https://github.com/AnandGutte/awesome-agent-skills/issues/new?template=submit-skill.yml) · [Weekly roundup](https://anandgutte.github.io/awesome-agent-skills/weekly/) · [RSS](https://anandgutte.github.io/awesome-agent-skills/feed.xml)
 
-A community-curated directory of **172 Agent Skills** for Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, GitHub Copilot, Cursor, and more.
+A community-curated directory of **173 Agent Skills** for Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, GitHub Copilot, Cursor, and more.
 
 Find actual `SKILL.md` packages by task and check upstream ownership, licensing, install options, and review evidence before use. The directory is independent of the listed publishers. Submissions are free for individuals and organizations.
 
@@ -27,7 +27,7 @@ Ordered by individual skills.sh installs in the committed snapshot. See each pag
 
 ## Official Skills
 
-[Browse 104 publisher-maintained skills](https://anandgutte.github.io/awesome-agent-skills/?view=official#catalog). The publisher label applies to the source of the skill.
+[Browse 105 publisher-maintained skills](https://anandgutte.github.io/awesome-agent-skills/?view=official#catalog). The publisher label applies to the source of the skill.
 
 ## Recently Added
 
@@ -41,7 +41,7 @@ Community highlights · [BulkPublish scheduling](https://github.com/AnandGutte/a
 
 ## Browse by category
 
-- [Software engineering](#software-engineering) (24)
+- [Software engineering](#software-engineering) (25)
 - [AI and automation](#ai-and-automation) (11)
 - [Writing and storytelling](#writing-and-storytelling) (13)
 - [Video and animation](#video-and-animation) (17)
@@ -58,6 +58,7 @@ Skill pages include install commands, agent evidence, and caveats. Legacy source
 
 | Skill | What it does | Publisher / author | License | Review |
 | --- | --- | --- | --- | --- |
+| [Android ANR Diagnosis](https://anandgutte.github.io/awesome-agent-skills/skills/android-anr/) · [source](https://github.com/android/skills) | Investigate an unresponsive Android app by tracing blocking calls to the thread that runs them or checking a stack dump for delays outside the app. | Google LLC | [Apache-2.0](https://github.com/android/skills/blob/c3391a1fd07434c7d4e4b34838cbca26e5f569d0/LICENSE.txt) | Metadata verified |
 | [Android Edge-to-Edge](https://anandgutte.github.io/awesome-agent-skills/skills/android-edge-to-edge/) · [source](https://github.com/android/skills) | Fix controls hidden by system bars or the keyboard and check how scrolling lists and dialogs handle screen insets. | Google LLC | [Apache-2.0](https://github.com/android/skills/blob/c3391a1fd07434c7d4e4b34838cbca26e5f569d0/LICENSE.txt) | Metadata verified |
 | [Android Gradle Plugin 9 Migration](https://anandgutte.github.io/awesome-agent-skills/skills/android-agp-9/) · [source](https://github.com/android/skills) | Move Android modules to built-in Kotlin and the new Gradle DSL, then check annotation processors and custom BuildConfig fields for migration gaps. | Google LLC | [Apache-2.0](https://github.com/android/skills/blob/c3391a1fd07434c7d4e4b34838cbca26e5f569d0/LICENSE.txt) | Metadata verified |
 | [Android XML to Jetpack Compose](https://anandgutte.github.io/awesome-agent-skills/skills/android-xml-compose/) · [source](https://github.com/android/skills) | Convert one Android layout to Compose while keeping surrounding Views in place. Compare a preview with the original screen and add a UI regression test. | Google LLC | [Apache-2.0](https://github.com/android/skills/blob/c3391a1fd07434c7d4e4b34838cbca26e5f569d0/LICENSE.txt) | Metadata verified |
